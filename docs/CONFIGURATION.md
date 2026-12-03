@@ -12,7 +12,7 @@ blended by game phase (tapered evaluation).
 
 | Field | Default | Meaning | UCI option |
 |---|---|---|---|
-| `engine.name`, `engine.version`, `engine.author` | `Fig`, `2.2`, `Fig contributors` | Reported by `uci` and `--version`. | |
+| `engine.name`, `engine.version`, `engine.author` | `Fig`, `1.0`, `Fig contributors` | Reported by `uci` and `--version`. | |
 | `hash_mb` (`hash_mb_min`, `hash_mb_max`) | 16 (1, 1024) | Transposition table size. | `Hash` |
 | `threads` (`threads_max`) | 1 (16) | Search threads. | `Threads` |
 | `move_overhead_ms` | 30 | Latency margin per move. | `Move Overhead` |

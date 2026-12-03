@@ -7,7 +7,7 @@ text is written to stdout; diagnostics go to stderr.
 ## Engine identity
 
 ```
-id name Fig 2.2
+id name Fig 1.0
 id author Fig contributors
 ```
 
@@ -93,7 +93,7 @@ Defaults come from `config.lua` (see [CONFIGURATION.md](CONFIGURATION.md)).
 
 ```
 > uci
-< id name Fig 2.2
+< id name Fig 1.0
 < ...
 < uciok
 > setoption name Threads value 2

@@ -3,15 +3,16 @@
 Release notes for Fig. The full engineering history, with the measurement
 behind every engine change, is in [docs/DEVLOG.md](docs/DEVLOG.md).
 
-## 2.2 — first release as Fig
+## 1.0 — first release as Fig
 
-The engine formerly developed as *LuaChess* is renamed **Fig**. Playing
+The engine formerly developed as *LuaChess* (last version 2.2) is renamed
+**Fig** and released as version 1.0. Playing
 strength and search behaviour are unchanged from LuaChess 2.2: the bench node
 signature is identical and the full test suite passes on Lua 5.4 and 5.3.
 
 ### Renamed
 
-* Engine name (`id name Fig 2.2`), author `Fig contributors`, console and
+* Engine name (`id name Fig 1.0`), author `Fig contributors`, console and
   analysis-board titles, log prefixes (`fig: ...`).
 * C core: `src/native/luachess_core.c` → `src/native/fig_core.c`, Lua module
   `fig_core`, build output `src/native/build/fig_core.so`, compile-time switch

@@ -8,7 +8,7 @@ local config = {}
 
 config.engine = {
   name = "Fig",
-  version = "2.2",
+  version = "1.0",
   author = "Fig contributors",
 }
 
