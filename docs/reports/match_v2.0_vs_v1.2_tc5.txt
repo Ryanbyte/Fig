@@ -1,0 +1,5 @@
+match: A=.  B=versions/v1.2  tc 5+0.05  openings=148  max games=100  no SPRT  concurrency=2  (Lua 5.4)
+------------------------------------------------------------------------------
+RESULT A=. B=versions/v1.2 tc 5+0.05: +96 =3 -1  (100 games)  score 97.5%  Elo +636.4 [+501.8, +1600.0]  LOS 100.0%  LLR 16.96 [-2.94, 2.94]
+pair scores (A): 0:0 0.5:0 1:1 1.5:3 2:46
+terminations: adjudicated win=85, checkmate=12, threefold repetition=3

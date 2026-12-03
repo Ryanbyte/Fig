@@ -1,0 +1,70 @@
+# 1.d4 without 1...d5 / 2.c4 lines: London, Trompowsky, Torre, Colle, Dutch, Old Benoni, English Defence, odd replies
+
+# London and Jobava systems
+d4 Nf6 Nf3 e6! Bf4 c5 e3 Nc6 c3 d5 Nbd2 Bd6 Bg3 O-O Bd3 b6 Ne5 Bb7 f4 Ne7
+d4 Nf6 Nf3 e6! Bf4 b6 e3 Bb7 h3 Be7 Bd3 O-O O-O c5 c3 d6 Nbd2 Nbd7 Qe2 Re8
+d4 Nf6 Nf3 g6! Bf4 Bg7 e3 O-O Be2 d6 h3 c5 c3 b6 O-O Bb7 Nbd2 Nbd7
+d4 Nf6 Nf3 g6! Bf4 Bg7 e3 d6 h3 O-O Be2 c5 c3 Qb6 Qb3 Be6 Qxb6 axb6
+d4 Nf6 Bf4 g6 Nc3 d5 e3 Bg7 h4 c5 h5 Nc6 Nb5 Qa5+ c3 a6 Na3 cxd4 exd4
+d4 Nf6 Bf4 e6 e3 c5 c3 Qb6 Qb3 Nc6 Nd2 Be7
+d4 Nf6 Bf4 d5 e3 e6 Nd2 c5 c3 Nc6 Ngf3 Bd6 Bg3 O-O Bd3 Qe7
+# Trompowsky and Torre
+d4 Nf6 Bg5 e6! e4 h6 Bxf6 Qxf6 Nc3 d6 Qd2 g5 O-O-O Nc6 f4 Bd7
+d4 Nf6 Bg5 Ne4! Bf4 c5 f3 Qa5+ c3 Nf6 d5 Qb6 Bc1 e6 e4 exd5 exd5 d6
+d4 Nf6 Bg5 Ne4! Bh4 c5 f3 g5 fxe4 gxh4 e3 Bh6 Kf2 cxd4 exd4 d6
+d4 Nf6 Bg5 c5 Bxf6 gxf6 d5 Qb6 Qc1 f5 c3 Bg7 e3 d6
+d4 Nf6 Bg5 d5 e3 c5 Bxf6 gxf6 c4 dxc4 Bxc4 Nc6 Nf3 e6
+d4 Nf6 Bg5 g6 Bxf6 exf6 e3 d5 c4 dxc4 Bxc4 Bd6
+d4 Nf6 Nf3 e6! Bg5 c5 e3 h6 Bh4 cxd4 exd4 Be7 Nbd2 d6 c3 Nc6 Bd3 O-O O-O b6
+d4 Nf6 Nf3 g6! Bg5 Bg7 Nbd2 d5 e3 O-O Bd3 c5 c3 Nbd7 O-O b6
+d4 Nf6 Nf3 d6 Nc3 g6 e4 Bg7 Be2 O-O O-O c6 a4 Nbd7
+d4 Nf6 Nf3 c5 d5 b5 Bg5 Bb7 Bxf6 exf6 e4 a6 a4 Qe7
+d4 Nf6 Nf3 b6 g3 Bb7 Bg2 e6 O-O Be7 c4 O-O Nc3 Ne4
+d4 Nf6 Nf3 d5! e3 e6 Bd3 c5 b3 Nc6 O-O Bd6 Bb2 O-O Nbd2 b6 a3 Bb7
+d4 Nf6 e3 g6 Bd3 Bg7 f4 d6 Nf3 O-O O-O c5 c3 Nc6
+d4 Nf6 Nc3 d5 Bg5 Nbd7 f3 c6 e4 dxe4 fxe4 e5 d5 Bc5
+d4 Nf6 Nd2 d5 e3 c5 c3 Nc6 Ngf3 e6 Bd3 Bd6
+d4 Nf6 g3 g6 Bg2 Bg7 Nf3 O-O O-O d6 c4 Nbd7 Nc3 e5
+d4 Nf6 f3 d5 e4 dxe4 Nc3 exf3 Nxf3 g6 Bc4 Bg7 O-O O-O
+d4 Nf6 e4? Nxe4 Bd3 Nf6 Nf3 d6 O-O g6 Re1 Bg7 c4 O-O
+# Dutch
+d4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 Nc3 Qe8 d5 Na6 Rb1 c5 dxc6 bxc6 b4 Nc7
+d4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 Nc3 c6 d5 e5 dxe6 Bxe6 b3 Na6 Bb2 Ne4
+d4 f5 g3 Nf6 Bg2 e6 Nf3 d5 O-O Bd6 c4 c6 b3 Qe7 Bb2 b6 Ne5 Bb7 Nd2 O-O
+d4 f5 g3 Nf6 Bg2 e6 Nf3 Be7 O-O O-O c4 d6 Nc3 Qe8 Re1 Qg6 e4 fxe4 Nxe4 Nxe4 Rxe4 Nc6
+d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d6 Nc3 Qe8 Re1 Qg6 e4 fxe4 Nxe4 Nxe4 Rxe4 Nc6
+d4 f5 c4 Nf6 Nc3 e6 Nf3 Bb4 Qb3 c5 a3 Bxc3+ Qxc3 Ne4 Qc2 Qa5+ Bd2 Nxd2 Nxd2
+d4 f5 Bg5 g6 Nd2 Bg7 c3 Nf6 Ngf3 d6 e4 fxe4 Nxe4 O-O
+d4 f5 Nc3 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bxd6 cxd6 Bd3 O-O O-O
+d4 f5 Nf3 Nf6 g3 g6 Bg2 Bg7 O-O O-O b3 d6 Bb2 Qe8 c4 e5
+d4 f5 h3 Nf6 g4 fxg4 hxg4 Nxg4 e4 d6 Be2 Nf6 Nc3
+d4 f5 e4? fxe4 Nc3 Nf6 Bg5 Nc6 d5 Ne5 Qd4 Nf7 Bxf6 exf6 Nxe4 f5
+d4 f5 Qd3 d5 g4 fxg4 h3 Nf6 hxg4 Bxg4 Nf3
+# Old Benoni, English Defence, Modern, odd replies
+d4 c5 d5 e5 e4 d6 Nc3 Be7 Nf3 Bg4 Be2 Bxf3 Bxf3 Bg5 O-O Nd7
+d4 c5 d5 Nf6 c4 b5 cxb5 a6 bxa6 Bxa6 Nc3 d6 e4 Bxf1 Kxf1 g6
+d4 c5 d5 d6 e4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O e6
+d4 c5 dxc5 e6 b4 a5 c3 axb4 cxb4 b6
+d4 c5 c3 cxd4 cxd4 d5 Nc3 Nf6 Bf4 Nc6 e3 a6
+d4 e6 c4 b6 a3 Bb7 Nc3 f5 d5 Nf6 g3 Bd6 Bg2 O-O Nh3 Na6
+d4 e6 c4 b6 e4 Bb7 Bd3 f5 exf5 Bxg2 Qh5+ g6 fxg6 Bg7 gxh7+ Kf8
+d4 e6 c4 Bb4+ Bd2 Bxd2+ Qxd2 d5 Nc3 Nf6 Nf3 O-O e3 Nbd7
+d4 e6 e4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 Bxe7 Qxe7 f4 O-O
+d4 e6 Nf3 c5 e3 Nf6 Bd3 d5 c3 Nc6 Nbd2 Bd6
+d4 g6 c4 Bg7 Nc3 d6 e4 Nc6 Be3 e5 d5 Nce7 g4 f5
+d4 g6 e4 Bg7 Nc3 d6 Be3 a6 Qd2 b5 f3 Nd7 h4 h5
+d4 g6 Nf3 Bg7 c4 d6 Nc3 Nf6 e4 O-O Be2 e5 O-O Nc6
+d4 d6 e4 Nf6 Nc3 g6 Be3 c6 Qd2 b5 f3 Nbd7
+d4 d6 c4 e5 Nf3 e4 Ng5 f5 Nc3 Nf6 g3 Be7 Bg2 O-O O-O c6
+d4 d6 Nf3 Bg4 c4 Nd7 e4 e5 Be2 Ngf6 Nc3 Be7 O-O O-O Be3 c6
+d4 Nc6!? d5 Ne5 e4 e6 f4 Ng6 Nf3 exd5 exd5 Bc5
+d4 Nc6!? c4 e5 d5 Nce7 e4 Ng6 Be3 Bb4+ Nd2 d6
+d4 Nc6!? Nf3 d5 c4 Bg4 cxd5 Bxf3 gxf3 Qxd5 e3 e5 Nc3 Bb4
+d4 e5? dxe5 Nc6 Nf3 Qe7 Qd5 f6 exf6 Nxf6 Qb3 d5 Bg5 Be6
+d4 b5? e4 Bb7 Bd3 a6 Nf3 e6 O-O c5 c3 Nf6 Qe2
+d4 b6!? e4 Bb7 Bd3 e6 Nf3 c5 c3 Nf6 Qe2 Be7 O-O
+d4 a6? e4 b5 Nf3 Bb7 Bd3 e6 O-O c5 c3 Nf6
+d4 g5? Bxg5 c5 c3 Qb6 Qb3 Qxb3 axb3 cxd4 cxd4
+d4 h6? e4 c5 d5 d6 Nc3 g6 Nf3 Bg7
+d4 c6 e4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6
+d4 c6 c4 d5 Nf3 Nf6 Nc3 dxc4 a4 Bf5

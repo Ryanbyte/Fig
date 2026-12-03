@@ -1,0 +1,19 @@
+# C core, built automatically on first use
+src/native/build/
+
+# Tablebase generator temporaries
+*.fgtb.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Release archives (make dist)
+dist/
+
+# Editors / OS
+.DS_Store
+*.swp
+.vscode/
+.idea/

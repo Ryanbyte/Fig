@@ -1,0 +1,4 @@
+Chess piece images: "cburnett" set by Colin M. L. Burnett.
+Source: https://github.com/lichess-org/lila (public/piece/cburnett), rendered from SVG to PNG.
+Licensed under the BSD 3-Clause, GPLv2+ and GFDL (triple-licensed; pick any). See
+https://en.wikipedia.org/wiki/User:Cburnett/GFDL_images for details.

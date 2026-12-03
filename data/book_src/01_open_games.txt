@@ -1,0 +1,138 @@
+# 1.e4 e5: Ruy Lopez, Italian, Scotch, Petroff, Four Knights, Vienna, King's Gambit and sidelines.
+# Marks: ! preferred (30), none normal (10), !? occasional (4), ? never played by the engine (0).
+
+# Ruy Lopez, closed main lines
+e4! e5! Nf3! Nc6! Bb5! a6! Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Na5 Bc2 c5 d4 Qc7 Nbd2 cxd4 cxd4 Nc6 Nb3 a5
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Bb7 d4 Re8 Nbd2 Bf8 a4 h6 Bc2 exd4 cxd4 Nb4 Bb1 c5
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Nb8 d4 Nbd7 Nbd2 Bb7 Bc2 Re8 Nf1 Bf8 Ng3 g6
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Be6 d4 Bxb3 axb3 exd4 cxd4 d5 e5 Ne4
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4 Bg4 Be3 exd4 cxd4 Na5 Bc2 c5
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5 exd5 Nxd5 Nxe5 Nxe5 Rxe5 c6 d4 Bd6 Re1 Qh4 g3 Qh3 Be3 Bg4 Qd3 Rae8
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O h3 Bb7 d3 d6 a3 Na5 Ba2 c5 Nc3
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O a4 b4 d3 d6 a5 Be6 Nbd2
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 d3 b5 Bb3 d6 a4 Bd7 c3 O-O Re1 h6 Nbd2 Re8
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Bxc6 dxc6 d3 Nd7 Nbd2 O-O Nc4 f6 Nh4 Nc5
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Qe2 b5 Bb3 O-O c3 d5 d3 Bb7 Nbd2 Re8
+# Ruy Lopez, Open and Archangelsk
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 b5 Bb3 d5 dxe5 Be6 Nbd2 Nc5 c3 d4 Ng5 dxc3 Nxe6 fxe6 bxc3 Qd3
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 b5 Bb3 d5 dxe5 Be6 c3 Be7 Be3 O-O Nbd2 Qd7
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 Re1 Nc5 Bxc6 dxc6 Nxe5 Be7 d4 Ne6
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O b5 Bb3 Bb7 Re1 Bc5 c3 d6 d4 Bb6 Be3 O-O Nbd2 h6
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O b5 Bb3 Bc5 a4 Rb8 c3 d6 d4 Bb6 axb5 axb5
+# Ruy Lopez, Berlin and other third moves
+e4 e5 Nf3 Nc6 Bb5 Nf6 O-O! Nxe4 d4 Nd6 Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8 Nc3 Ke8 h3 h5 Bf4 Be7 Rad1 Be6
+e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 Re1 Nd6 Nxe5 Be7 Bf1 Nxe5 Rxe5 O-O d4 Bf6 Re1 Re8
+e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Bc5 c3 O-O d4 Bb6 Bg5 h6 Bh4 d6 Qd3
+e4 e5 Nf3 Nc6 Bb5 Nf6 d3 Bc5 c3 O-O O-O d6 h3 a6 Ba4 Ba7 Re1 Ne7 Nbd2 Ng6
+e4 e5 Nf3 Nc6 Bb5 Nf6 d3 d6 c3 g6 O-O Bg7 Re1 O-O Nbd2 Nd7
+e4 e5 Nf3 Nc6 Bb5 Bc5 c3 Nf6 O-O O-O d4 Bb6 Bg5 h6 Bh4 d6 Qd3
+e4 e5 Nf3 Nc6 Bb5 Bc5 O-O Nd4 Nxd4 Bxd4 c3 Bb6 d4 c6 Ba4 d6
+e4 e5 Nf3 Nc6 Bb5 d6 d4 Bd7 Nc3 Nf6 O-O Be7 Re1 exd4 Nxd4 O-O Bf1 Re8
+e4 e5 Nf3 Nc6 Bb5 Nd4 Nxd4 exd4 O-O c6 Bc4 Nf6 Re1 d6 c3 Be7 cxd4 O-O
+e4 e5 Nf3 Nc6 Bb5 f5? Nc3! fxe4 Nxe4 d5 Nxe5 dxe4 Nxc6 Qg5 Qe2 Nf6 f4 Qxf4 Ne5+ c6 d4 Qh4+ g3 Qh3 Bc4
+e4 e5 Nf3 Nc6 Bb5 g6 c3 a6 Ba4 d6 d4 Bd7 O-O Bg7 dxe5 dxe5
+e4 e5 Nf3 Nc6 Bb5 Nge7 c3 d6 d4 Bd7 O-O Ng6 Re1 Be7
+e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 O-O f6 d4 exd4 Nxd4 c5 Nb3 Qxd1 Rxd1 Bg4 f3 Be6 Nc3 Bd6
+e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 O-O Bg4 h3 h5 d3 Qf6 Nbd2 Ne7 Re1 Ng6
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 c3 Bd7 d4 Nf6 O-O Be7 Nbd2 O-O Re1 Re8
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 c3 f5 exf5 Bxf5 d4 e4 Ng5 d5 f3 e3
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 b5 Bb3 Na5 O-O d6 d4 Nxb3 axb3 f6
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d3 b5 Bb3 Be7 O-O O-O a4 Bb7 Nc3 b4 Nd5
+# Italian game
+e4 e5 Nf3 Nc6 Bc4 Bc5! c3 Nf6 d3 d6 O-O a6 a4 h6 Re1 O-O h3 Ba7 Nbd2 Re8 b4 Be6
+e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 O-O O-O d5 exd5 Nxd5 a4 a6 Re1 Ba7 Nbd2 Bg4
+e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Bd2 Bxd2+ Nbxd2 d5 exd5 Nxd5 Qb3 Nce7 O-O O-O
+e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 b4 Bb6 d3 d6 a4 a6 O-O O-O Nbd2 Ba7
+e4 e5 Nf3 Nc6 Bc4 Bc5 O-O Nf6 d3 d6 c3 O-O Re1 a6 Bb3 Ba7 h3 h6 Nbd2 Re8
+e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 cxd4 d5 exd5 Nxd5 Ba3 Be6
+e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 Nc3 Nf6 Nd5 Nxd5 exd5 Nd4
+e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 c3 d6 O-O a6 Bb3 Ba7 Nbd2 O-O h3 h6 Re1 Re8
+e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Be7 O-O O-O Re1 d6 c3 Na5 Bb5 a6 Ba4 b5 Bc2 c5
+e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 c3 d6 O-O O-O Re1 a6 Bb3 Ba7 h3 h6 Nbd2 Be6
+e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Na5 Bb5+ c6 dxc6 bxc6 Be2 h6 Nf3 e4 Ne5 Bd6 d4 exd3 Nxd3 Qc7
+e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5? d4! Bb4+ c3 Be7 Nxf7 Kxf7 Qf3+ Ke6 Qe4
+e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5!? Bxf7+ Ke7 Bb3 Rf8 O-O d6 c3 h6 Nf3
+e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 Nxf7? Bxf2+ Kxf2 Nxe4+ Kg1 Qh4 g3 Nxg3 hxg3 Qxg3+ Kf1
+e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O Nxe4 Re1 d5 Bxd5 Qxd5 Nc3 Qa5 Nxe4 Be6 Neg5 O-O-O Nxe6 fxe6 Rxe6 Bd6
+e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 e5 d5 Bb5 Ne4 Nxd4 Bd7 Bxc6 bxc6 O-O Be7
+e4 e5 Nf3 Nc6 Bc4 Be7 d4 d6 d5 Nb8 Bd3 Nf6 c4 O-O h3
+e4 e5 Nf3 Nc6 Bc4 d6 d4 Bg4 dxe5 Nxe5 Nxe5 Bxd1? Bxf7+ Ke7 Bg5#
+e4 e5 Nf3 Nc6 Bc4 d6 d4 Bg4 dxe5 Nxe5 Nxe5 dxe5 Qxd8+ Rxd8 Bxf7+ Kxf7 Nc3
+e4 e5 Nf3 Nc6 Bc4 d6 c3 Nf6 d4 Be7 O-O O-O Re1
+e4 e5 Nf3 Nc6 Bc4 Nd4? Nxd4! exd4 c3 Nf6 d3 dxc3 bxc3 d5 exd5 Nxd5 O-O Be7
+e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5? Qg5! Nxf7? Qxg2 Rf1 Qxe4+ Be2 Nf3#
+# Scotch
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 e5 Qe7 Qe2 Nd5 c4 Ba6 b3 g6 f4 Bg7 Bb2 O-O
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nc3 Bb4 Nxc6 bxc6 Bd3 d5 exd5 cxd5 O-O O-O Bg5 c6
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 Ne5 Be2 Qg6 O-O d5
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Nxc6 Qf6 Qd2 dxc6 Nc3 Be6 Na4 Rd8 Bd3 Bd4
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Nb3 Bb6 a4 a6 Nc3 Nf6 Nd5 Nxd5 exd5 Ne7
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Qh4 Nc3 Bb4 Be2 Qxe4 Nb5 Bxc3+ bxc3 Kd8 O-O
+e4 e5 Nf3 Nc6 d4 exd4 Bc4 Nf6 e5 d5 Bb5 Ne4 Nxd4 Bd7 Bxc6 bxc6 O-O Bc5
+e4 e5 Nf3 Nc6 d4 exd4 Bc4 Bc5 c3 Nf6 cxd4 Bb4+ Bd2 Bxd2+ Nbxd2 d5
+e4 e5 Nf3 Nc6 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Bg4 Be2 Bb4+ Nc3 Bxf3 Bxf3 Qc4
+e4 e5 Nf3 Nc6 d4 exd4 c3 Nf6 e5 Nd5 cxd4 d6 Bc4 Nb6 Bb5 dxe5 Nxe5 Bd7
+# Four Knights and Three Knights
+e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Bb4 O-O O-O d3 d6 Bg5 Bxc3 bxc3 Qe7 Re1 Nd8 d4 Ne6
+e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Nd4 Ba4 Bc5 Nxe5 O-O Nd3 Bb6 e5 Ne8 O-O d6
+e4 e5 Nf3 Nc6 Nc3 Nf6 d4 exd4 Nxd4 Bb4 Nxc6 bxc6 Bd3 d5 exd5 cxd5 O-O O-O Bg5 c6
+e4 e5 Nf3 Nc6 Nc3 Nf6 g3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bd6 O-O O-O d3
+e4 e5 Nf3 Nc6 Nc3 Bc5 Nxe5 Nxe5 d4 Bd6 dxe5 Bxe5 Bd3 Ne7 O-O
+e4 e5 Nf3 Nc6 Nc3 g6 d4 exd4 Nd5 Bg7 Bg5 Nce7 Nxd4 c6 Nc3 h6 Be3 Nf6
+# Petroff
+e4 e5 Nf3 Nf6 Nxe5! d6 Nf3 Nxe4 d4 d5 Bd3 Nc6 O-O Be7 c4 Nb4 Be2 O-O Nc3 Bf5 a3 Nxc3 bxc3 Nc6
+e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Bd6 O-O O-O c4 c6 Re1 Bf5 Qb3 Qd7 Nc3 Nxc3 Bxf5 Qxf5 bxc3
+e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 Nc6 Qd2 Be6 O-O-O Qd7 Kb1 Bf6
+e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Qe2 Qe7 d3 Nf6 Bg5 Qxe2+ Bxe2 Be7 Nc3 c6 O-O-O Na6
+e4 e5 Nf3 Nf6 Nxe5 d6 Nc4 Nxe4 d4 d5 Ne3 Be6 Nd2 Nxd2 Bxd2 c5
+e4 e5 Nf3 Nf6 Nxe5 Nxe4? Qe2! Qe7 Qxe4 d6 d4 dxe5 dxe5 Nc6 Bb5 Bd7
+e4 e5 Nf3 Nf6 Nxe5 Nc6? Nxc6 dxc6 d3 Bc5 Be2 h5 c3 Ng4
+e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7 Bxd7 O-O Bd6 c4 c6 cxd5 cxd5 Qh5 O-O Qxd5 Bc6 Qh5 g6
+e4 e5 Nf3 Nf6 d4 exd4 e5 Ne4 Qxd4 d5 exd6 Nxd6 Bd3 Nc6 Qf4 g6 O-O Bg7
+e4 e5 Nf3 Nf6 Nc3 Nc6 Bb5 Bb4 O-O O-O d3 d6 Bg5 Bxc3 bxc3 Qe7
+# Philidor and Elephant gambits, rare second moves for Black
+e4 e5 Nf3 d6 d4! Nf6 Nc3 Nbd7 Bc4 Be7 O-O O-O Re1 c6 a4 b6 h3 Bb7
+e4 e5 Nf3 d6 d4 exd4 Nxd4 Nf6 Nc3 Be7 Bf4 O-O Qd2 a6 O-O-O d5
+e4 e5 Nf3 d6 d4 Nd7 Bc4 c6 O-O Be7 dxe5 dxe5 Ng5 Bxg5 Qh5 g6 Qxg5 Qxg5 Bxg5
+e4 e5 Nf3 d5? exd5! e4 Qe2 Nf6 Nc3 Be7 Nxe4 Nxd5 d4 O-O c4
+e4 e5 Nf3 f6? Nxe5! fxe5 Qh5+ Ke7 Qxe5+ Kf7 Bc4+ d5 Bxd5+ Kg6 h4 h5 Bxb7
+e4 e5 Nf3 Qf6? Bc4 Qg6 O-O Qxe4 Bxf7+ Kxf7 Ng5+ Kg6 Nxe4
+e4 e5 Nf3 Qe7 Bc4 Nf6 O-O Nc6 Re1 d6 c3 Bg4 d4
+e4 e5 Nf3 Bc5 Nxe5 Bxf2+? Kxf2 Qh4+ g3 Qxe4 Qe2 Qxh1 Ng6+
+e4 e5 Nf3 Bc5 Nxe5 Qe7 d4 Bb6 Nf3 Qxe4+ Be2 Nf6 O-O d6
+# Vienna and Bishop's opening
+e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Nf3 Be7 d4 O-O Bd3 f5 exf6 Bxf6 O-O Nc6
+e4 e5 Nc3 Nf6 Bc4 Nxe4 Qh5 Nd6 Bb3 Nc6 Nb5 g6 Qf3 f5 Qd5 Qe7 Nxc7+ Kd8 Nxa8 b6
+e4 e5 Nc3 Nf6 Bc4 Nc6 d3 Bb4 Nge2 d5 exd5 Nxd5 O-O Be6
+e4 e5 Nc3 Nf6 g3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bd6 Nf3 O-O O-O Nd7 d4
+e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 Qd4 d3
+e4 e5 Nc3 Nc6 f4 exf4 Nf3 g5 h4 g4 Ng5 h6 Nxf7 Kxf7 d4 d5
+e4 e5 Nc3 Bc5 Nf3 d6 d4 exd4 Nxd4 Nf6 Bg5 h6 Bh4 O-O
+e4 e5 Bc4 Nf6 d3 c6 Nf3 d5 Bb3 Bd6 Nc3 dxe4 Ng5 O-O Ngxe4 Nxe4 Nxe4 Bc7
+e4 e5 Bc4 Nf6 d4 exd4 Nf3 Nxe4 Qxd4 Nf6 Bg5 Be7 Nc3 c6 O-O-O d5
+e4 e5 Bc4 Bc5 Qh5? Qe7 Nc3 Nf6 Qf3 Nc6 Nge2 d6 d3 Be6
+# King's Gambit
+e4 e5 f4 exf4 Nf3 g5 h4 g4 Ne5 Nf6 d4 d6 Nd3 Nxe4 Bxf4 Bg7 c3 Qe7 Qe2 Bf5
+e4 e5 f4 exf4 Nf3 g5 Bc4 g4 O-O gxf3 Qxf3 Qf6 e5 Qxe5 d3 Bh6 Nc3 Ne7
+e4 e5 f4 exf4 Nf3 d6 d4 g5 h4 g4 Ng1 Qf6 Nc3 c6 Nge2 f3
+e4 e5 f4 exf4 Nf3 Nf6 e5 Nh5 d4 d6 Qe2 Be7 exd6 Qxd6 Nc3 O-O
+e4 e5 f4 exf4 Nf3 d5 exd5 Nf6 Bb5+ c6 dxc6 bxc6 Bc4 Nd5 O-O Bd6
+e4 e5 f4 exf4 Bc4 Nf6 Nc3 c6 Bb3 d5 exd5 cxd5 d4 Bd6 Nge2 O-O
+e4 e5 f4 d5 exd5 exf4 Nf3 Nf6 Bc4 Nxd5 O-O Be7 Bxd5 Qxd5 Nc3 Qd8 d4
+e4 e5 f4 Bc5 Nf3 d6 c3 Nf6 fxe5 dxe5 d4 exd4 cxd4 Bb4+ Bd2 Bxd2+ Nbxd2 Nc6
+e4 e5 f4 Nc6 Nf3 f5 exf5 e4 Ng5 Nf6 d3 exd3 Bxd3 d5
+# Centre game, Danish, Ponziani, odd second moves for White
+e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Nf6 Nc3 Bb4 Bd2 O-O O-O-O Re8 Qg3 Rxe4 a3 Bd6 f4
+e4 e5 d4 exd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4+ Nc3 Bxf3 Bxf3 Qc4
+e4 e5 d4 exd4 c3 dxc3 Bc4 cxb2 Bxb2 d5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+ Qd2 Bxd2+ Nxd2 c5
+e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5 Ne7 Nxe5 Ng6 Qd4 Qf6 Nxg6 hxg6 Be3
+e4 e5 Nf3 Nc6 c3 d5 Qa4 f6 Bb5 Ne7 exd5 Qxd5 d4 Bd7
+e4 e5 Nf3 Nc6 Be2 Nf6 d3 d5 Nbd2 Bc5 O-O O-O c3 a5
+e4 e5 Nf3 Nc6 g3 Nf6 d3 d5 Nbd2 Bc5 Bg2 dxe4 dxe4 O-O O-O
+e4 e5 Nf3 Nc6 Nxe5? Nxe5 d4 Ng6 Bc4 Bc5 O-O d6
+e4 e5 Qh5? Nc6 Bc4 g6 Qf3 Nf6 Ne2 Bg7 Nbc3 d6 d3 Bg4 Qg3 O-O
+e4 e5 Qf3? Nf6 Bc4 Nc6 Ne2 Bc5 c3 d6 d3 O-O
+e4 e5 Ne2 Nf6 Ng3 Bc5 Nc3 d6 Bc4 Nc6 d3 Na5
+e4 e5 a3 Nf6 Nc3 d5 exd5 Nxd5 Nf3 Nc6 Bb5 Nxc3 bxc3 Bd6
+e4 e5 c3 Nf6 d4 Nxe4 dxe5 d5 Nd2 Nc5 Ngf3 Nc6
+e4 e5 d3 Nf6 Nf3 Nc6 g3 d5 Nbd2 Bc5 Bg2 O-O O-O

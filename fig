@@ -1,0 +1,15 @@
+#!/bin/sh
+# Fig launcher: runs main.lua with the first Lua 5.4 / 5.3 interpreter found.
+# Point a chess GUI at this file to use Fig as a UCI engine.
+# Set FIG_LUA to force a specific interpreter.
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "$FIG_LUA" ]; then
+  exec "$FIG_LUA" "$here/main.lua" "$@"
+fi
+for lua in lua5.4 lua54 lua5.3 lua53 lua; do
+  if command -v "$lua" >/dev/null 2>&1; then
+    exec "$lua" "$here/main.lua" "$@"
+  fi
+done
+echo "fig: no Lua interpreter found (install Lua 5.4 or 5.3, or set FIG_LUA)" >&2
+exit 127

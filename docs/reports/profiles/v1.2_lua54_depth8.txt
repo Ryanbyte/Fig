@@ -1,0 +1,109 @@
+Fig profile: root=./ depth=8 positions=20 (Lua 5.4)
+------------------------------------------------------------------------
+ 1. mid g1f3   nodes      5625    0.06s    89074 nps
+ 2. mid e2a6   nodes     43869    0.74s    59157 nps
+ 3. mid c4c5   nodes     20157    0.28s    71254 nps
+ 4. mid d7c8q  nodes      7167    0.09s    83356 nps
+ 5. mid c3d5   nodes     11618    0.17s    68971 nps
+ 6. mid d4c5   nodes     11474    0.16s    71417 nps
+ 7. mid b3e6   nodes     11583    0.15s    76405 nps
+ 8. mid d2d3   nodes     10515    0.19s    55059 nps
+ 9. mid e2e3   nodes     21023    0.32s    66663 nps
+10. mid f1d3   nodes     12650    0.17s    75184 nps
+11. mid a2a3   nodes     16839    0.23s    73641 nps
+12. mid h7h6   nodes     10903    0.13s    87192 nps
+13. end b4f4   nodes     11509    0.10s   112027 nps
+14. end f2f3   nodes      3924    0.03s   151816 nps
+15. end d1d8   nodes        53    0.00s   123543 nps
+16. end e3d3   nodes      2142    0.01s   184767 nps
+17. end e1d1   nodes     11651    0.10s   113743 nps
+18. end e3d3   nodes      2076    0.01s   140765 nps
+19. end g2f3   nodes      6292    0.05s   121182 nps
+20. end c3c4   nodes      6074    0.04s   137901 nps
+------------------------------------------------------------------------
+clean run: 227144 nodes in 3.04s = 74808 nps
+  mid positions: 183423 nodes, 2.68s, 68375 nps
+  end positions: 43721 nodes, 0.35s, 123592 nps
+profiled run: 10.44s CPU in Search.go, 1003249 samples, 5.86s attributed (rest = hook overhead)
+------------------------------------------------------------------------
+SELF time by function
+   time%  function                     defined at
+   25.7%  eval_pieces                  evaluation/eval.lua:159
+   17.5%  evaluate                     evaluation/eval.lua:422
+   12.2%  is_attacked                  board/position.lua:102
+    5.7%  generate                     movegen/movegen.lua:48
+    5.6%  score_moves                  search/search.lua:136
+    5.1%  least_attacker               search/see.lua:26
+    4.9%  generate_captures            movegen/movegen.lua:169
+    4.5%  pick                         search/search.lua:180
+    4.2%  negamax                      search/search.lua:286
+    3.8%  make                         board/position.lua:219
+    3.0%  mark_zone                    evaluation/eval.lua:133
+    1.8%  eval_king                    evaluation/eval.lua:375
+    1.8%  unmake                       board/position.lua:163
+    1.5%  see_ge                       search/see.lua:73
+    1.2%  qsearch                      search/search.lua:206
+    0.3%  probe                        search/tt.lua:57
+    0.3%  in_check                     board/position.lua:157
+    0.3%  static_eval_of               search/search.lua:89
+    0.3%  store                        search/tt.lua:69
+    0.2%  is_repetition                board/position.lua:337
+    0.1%  cheb                         evaluation/eval.lua:142
+    0.1%  to_tt                        search/search.lua:193
+------------------------------------------------------------------------
+INCLUSIVE time by function
+   time%  function                     defined at
+  100.0%  run_all                      tools/profile.lua:90
+  100.0%  go                           search/search.lua:541
+  100.0%  ?                            tools/profile.lua:0
+   99.9%  negamax                      search/search.lua:286
+   49.7%  qsearch                      search/search.lua:206
+   49.6%  static_eval_of               search/search.lua:89
+   49.3%  evaluate                     evaluation/eval.lua:422
+   25.9%  eval_pieces                  evaluation/eval.lua:159
+   11.3%  is_attacked                  board/position.lua:102
+   11.3%  score_moves                  search/search.lua:136
+    9.7%  make                         board/position.lua:219
+    6.7%  see_ge                       search/see.lua:73
+    6.0%  generate                     movegen/movegen.lua:48
+    5.1%  least_attacker               search/see.lua:26
+    4.8%  pick                         search/search.lua:180
+    4.4%  generate_captures            movegen/movegen.lua:169
+    3.3%  mark_zone                    evaluation/eval.lua:133
+    1.8%  eval_king                    evaluation/eval.lua:375
+    1.7%  unmake                       board/position.lua:163
+    0.3%  in_check                     board/position.lua:157
+    0.3%  probe                        search/tt.lua:57
+    0.2%  store                        search/tt.lua:69
+------------------------------------------------------------------------
+SELF time by source line
+    2.7%  board/position.lua:114     if board[sq + KG[i]] == kg then return true end
+    2.7%  board/position.lua:113     if board[sq + KN[i]] == kn then return true end
+    1.4%  search/search.lua:182      for j = i + 1, n do
+    1.4%  evaluation/eval.lua:445    if p ~= 0 and p ~= 13 then
+    1.3%  search/search.lua:184      if s > bs then bi, bs = j, s end
+    1.3%  evaluation/eval.lua:138    if IS_SQUARE[t] then z[t] = value end
+    1.1%  evaluation/eval.lua:447    eg = eg + VEG[p][sq]
+    1.1%  movegen/movegen.lua:180    if PCOLOR[p] == side then
+    1.1%  movegen/movegen.lua:59     if PCOLOR[p] == side then
+    1.1%  evaluation/eval.lua:446    mg = mg + VMG[p][sq]
+    1.1%  evaluation/eval.lua:209    if board[sq - dir - 1] == own_pawn or board[sq - dir + 1] ==
+    1.1%  search/search.lua:183      local s = scores[j]
+    1.1%  evaluation/eval.lua:137    local t = ksq + KG[i]
+    1.0%  evaluation/eval.lua:454    sqs[c][t][k] = sq
+    1.0%  evaluation/eval.lua:461    prank[c][rel] = prank[c][rel] + 1
+    1.0%  evaluation/eval.lua:460    if rel < rmin[c][f] then rmin[c][f] = rel end
+    1.0%  evaluation/eval.lua:459    pcount[c][f] = pcount[c][f] + 1
+    1.0%  evaluation/eval.lua:435    for f = 0, 9 do pc[f] = 0; rm[f] = 8 end
+    1.0%  evaluation/eval.lua:443    for sq = 21, 98 do
+    0.9%  evaluation/eval.lua:444    local p = board[sq]
+    0.9%  evaluation/eval.lua:219    local q1, q2 = board[sq + dir - 1], board[sq + dir + 1]
+    0.8%  evaluation/eval.lua:216    if CENTER[sq + dir - 1] then mg = mg + CENTER_ATK_MG; eg = e
+    0.8%  board/position.lua:112     for i = 1, 8 do
+    0.8%  evaluation/eval.lua:217    if CENTER[sq + dir + 1] then mg = mg + CENTER_ATK_MG; eg = e
+    0.8%  evaluation/eval.lua:243    local t = sq + KN[k]
+    0.7%  board/position.lua:110     if by == 0 then kn, kg, bi, ro, qu = 2, 6, 3, 4, 5 else kn, 
+    0.6%  search/search.lua:171      if b1 >= 0 then s = s + cont1[b1 + ck] // 2 end
+    0.6%  evaluation/eval.lua:450    local c = (p > 6) and 2 or 1
+    0.6%  evaluation/eval.lua:195    if pc[f - 1] == 0 and pc[f + 1] == 0 then
+    0.6%  search/search.lua:172      if b2 >= 0 then s = s + cont2[b2 + ck] // 2 end

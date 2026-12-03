@@ -1,0 +1,174 @@
+Fig test suite
+  PASS  fen/round trip of valid FENs                                 0.00s
+  PASS  fen/hash after parse equals from-scratch hash                0.00s
+  PASS  fen/rejects malformed FENs                                   0.00s
+  PASS  fen/validate() wraps parse()                                 0.00s
+  PASS  fen/four-field FEN defaults clocks                           0.00s
+  PASS  fen/impossible castling rights are normalised                0.00s
+  PASS  fen/impossible en passant squares are removed                0.00s
+  PASS  fen/whitespace around FEN is tolerated                       0.00s
+  PASS  fen/clone is independent and equal                           0.00s
+  PASS  fen/mirror_fen helper is an involution                       0.00s
+  PASS  movegen/initial position has 20 legal moves                  0.00s
+  PASS  movegen/make/unmake restores state and hash stays consistent (random playouts)   0.57s
+  PASS  movegen/generate_captures equals captures + queen promotions of generate   0.12s
+  PASS  movegen/illegal moves are rejected and leave the position untouched   0.00s
+  PASS  movegen/en passant: generated, executed and undone           0.00s
+  PASS  movegen/en passant only right after a double push            0.00s
+  PASS  movegen/en passant that exposes the king along the rank is illegal   0.00s
+  PASS  movegen/castling: both sides available on an empty back rank   0.00s
+  PASS  movegen/castling: not through or out of check, not into check   0.00s
+  PASS  movegen/castling: attacked b1 does not prevent queenside castling   0.00s
+  PASS  movegen/castling: blocked by pieces                          0.00s
+  PASS  movegen/castling moves the rook and updates hash             0.00s
+  PASS  movegen/castling rights are lost by king moves, rook moves and rook captures   0.00s
+  PASS  movegen/promotion: four choices, correct pieces, undone correctly   0.00s
+  PASS  movegen/promotion with capture                               0.00s
+  PASS  movegen/halfmove clock and fullmove number                   0.00s
+  PASS  movegen/side to move toggles and is part of the hash         0.00s
+  PASS  movegen/transposition gives identical hash                   0.00s
+  PASS  movegen/en passant square is hashed only when capture is possible   0.00s
+  PASS  movegen/null move: make/unmake restores state                0.00s
+  PASS  movegen/repetition detection                                 0.00s
+  PASS  movegen/in_check / is_attacked                               0.00s
+  PASS  movegen/has_non_pawn_material                                0.00s
+  PASS  movegen/checkmate and stalemate positions have no legal moves   0.00s
+  PASS  movegen/mating and stalemate positions: in_check distinguishes them   0.00s
+  PASS  notation/SAN basics: pawn push, knight move, captures        0.00s
+  PASS  notation/SAN castling                                        0.00s
+  PASS  notation/SAN disambiguation by file, rank and both           0.00s
+  PASS  notation/SAN check and mate suffixes                         0.00s
+  PASS  notation/SAN promotion                                       0.00s
+  PASS  notation/parse_san accepts variants                          0.00s
+  PASS  notation/parse_san rejects bad or ambiguous input            0.00s
+  PASS  notation/parse_uci errors                                    0.00s
+  PASS  notation/SAN round trip for every legal move in many positions   0.60s
+  PASS  notation/notation functions leave the position unchanged     0.00s
+  PASS  perft/perft startpos d1..5                                   4.69s
+  PASS  perft/perft kiwipete d1..4                                   3.84s
+  PASS  perft/perft position 3 d1..5                                 0.75s
+  PASS  perft/perft position 4 d1..4                                 0.39s
+  PASS  perft/perft position 5 d1..4                                 2.06s
+  PASS  perft/perft position 6 d1..4                                 3.31s
+  PASS  perft/perft extra #1 d6 3k4/3p4/8/K1P4r/8/8/8/8 b - - 0 1    1.64s
+  PASS  perft/perft extra #2 d6 8/8/4k3/8/2p5/8/B2P2K1/8 w - - 0 1   1.38s
+  PASS  perft/perft extra #3 d6 8/8/1k6/2b5/2pP4/8/5K2/8 b - d3 0 1   1.90s
+  PASS  perft/perft extra #4 d6 5k2/8/8/8/8/8/8/4K2R w K - 0 1       1.01s
+  PASS  perft/perft extra #5 d6 3k4/8/8/8/8/8/8/R3K3 w Q - 0 1       1.21s
+  PASS  perft/perft extra #6 d4 r3k2r/1b4bq/8/8/8/8/7B/R3K2R w KQkq - 0 1   1.21s
+  PASS  perft/perft extra #7 d4 r3k2r/8/3Q4/8/8/5q2/8/R3K2R b KQkq - 0 1   1.95s
+  PASS  perft/perft extra #8 d6 2K2r2/4P3/8/8/8/8/8/3k4 w - - 0 1    4.56s
+  PASS  perft/perft extra #9 d5 8/8/1P2K3/8/2n5/1q6/8/5k2 b - - 0 1   0.98s
+  PASS  perft/perft extra #10 d6 4k3/1P6/8/8/8/8/K7/8 w - - 0 1      0.37s
+  PASS  perft/perft extra #11 d6 8/P1k5/K7/8/8/8/8/8 w - - 0 1       0.16s
+  PASS  perft/perft extra #12 d6 K1k5/8/P7/8/8/8/8/8 w - - 0 1       0.00s
+  PASS  perft/perft extra #13 d7 8/k1P5/8/1K6/8/8/8/8 w - - 0 1      0.68s
+  PASS  perft/perft extra #14 d4 8/8/2k5/5q2/5n2/8/5K2/8 b - - 0 1   0.05s
+  PASS  perft/perft extra #15 d4 n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1   0.21s
+  PASS  perft/perft extra #16 d6 8/5bk1/8/2Pp4/8/1K6/8/8 w - d6 0 1   0.90s
+  PASS  perft/perft is colour-symmetric (mirrored positions match, depth 3)   0.72s
+  PASS  perft/divide sums to perft                                   0.08s
+  PASS  rules/insufficient material: dead positions                  0.00s
+  PASS  rules/insufficient material: live positions                  0.00s
+  PASS  rules/insufficient material tracks promotions and captures   0.00s
+  PASS  rules/checkmate: result goes to the mating side              0.00s
+  PASS  rules/stalemate is a draw                                    0.00s
+  PASS  rules/ongoing game                                           0.00s
+  PASS  rules/threefold is claimable, fivefold is automatic          0.00s
+  PASS  rules/fifty-move is claimable, seventy-five-move is automatic   0.00s
+  PASS  rules/checkmate on the 75th move still counts as mate        0.00s
+  PASS  rules/irreversible move resets repetition window             0.00s
+  PASS  rules/insufficient material is reported by status()          0.00s
+  PASS  eval/start position evaluates to the tempo bonus for either side   0.00s
+  PASS  eval/evaluation is colour-symmetric on fixed positions       0.00s
+  PASS  eval/evaluation is colour-symmetric along random playouts    0.14s
+  PASS  eval/regression: knight wrap-around must not count as a king-zone attack   0.00s
+  PASS  eval/side to move flips the sign (apart from tempo)          0.00s
+  PASS  eval/material ordering                                       0.00s
+  PASS  eval/being a queen down is clearly negative                  0.00s
+  PASS  eval/advanced passed pawn is worth more than a far one       0.00s
+  PASS  eval/blocked passed pawn is worth less                       0.00s
+  PASS  eval/mop-up drives the defending king to the corner          0.00s
+  PASS  eval/rook on an open file beats a closed file                0.00s
+  PASS  eval/opposite-coloured bishops shrink a pawn advantage       0.00s
+  PASS  eval/bishop pair bonus                                       0.00s
+  PASS  eval/evaluation does not modify the position                 0.00s
+        eval: 696791 evals/s
+  PASS  eval/evaluation speed (informational)                        0.03s
+  PASS  see/see: hand-computed exchanges are exact                   0.00s
+  PASS  see/see: board is restored                                   0.00s
+  PASS  see/see: en passant capture of an undefended pawn            0.00s
+  PASS  search/mate in 1 (back rank)                                 0.01s
+  PASS  search/mate in 1 (scholar's mate)                            0.00s
+  PASS  search/mate in 2 (rook ladder)                               0.00s
+  PASS  search/mate score survives table reuse (mate distance stored correctly)   0.00s
+  PASS  search/captures a hanging queen                              0.00s
+  PASS  search/sees a knight fork                                    0.00s
+  PASS  search/avoids a back-rank mate in 1                          0.00s
+  PASS  search/does not stalemate when it can mate                   0.00s
+  PASS  search/fifty-move rule: everything is a draw at halfmove clock 100   0.00s
+  PASS  search/returns no move when checkmated or stalemated         0.00s
+  PASS  search/search restores the position exactly                  0.00s
+  PASS  search/PV is a legal move sequence and starts with the best move   0.01s
+  PASS  search/deterministic: same position and depth give the same result   0.01s
+  PASS  search/node limit stops the search                           0.00s
+  PASS  search/movetime limit is respected                           0.16s
+  PASS  search/depth 1 always completes even with a tiny time budget   0.00s
+  PASS  search/info callback receives well-formed lines              0.00s
+  PASS  search/search never returns an illegal best move (many positions)   0.00s
+  PASS  search/self-play: the engine plays legal moves until the game ends or 60 plies   0.01s
+  PASS  search/timeman: movetime                                     0.00s
+  PASS  search/timeman: sudden death and increments                  0.00s
+  PASS  search/timeman: low clock never plans past what is left      0.00s
+  PASS  search/timeman: unbounded searches have no limits            0.00s
+  PASS  native/native: bench node signature (depth 5) is unchanged   0.02s
+  PASS  native/native: perft of the six standard positions           0.50s
+  PASS  native/native: legal moves match the Lua move generator (random games)   1.55s
+  PASS  native/native: search leaves the Lua position untouched      0.00s
+  PASS  native/native: repetitions in the game history are seen by the search   0.00s
+  PASS  native/native: parallel search (Threads) finds legal moves and leaves Threads 1 exact   0.14s
+  PASS  native/native: alpha-beta counters are reported and consistent   0.00s
+  PASS  native/native: two instances loaded from the same file are independent   0.01s
+  PASS  native/native: the build is cached until the C source changes   0.00s
+  PASS  book/book file loads and has at least 3000 positions         0.00s
+  PASS  book/every book move reachable from the start position is legal   0.30s
+  PASS  book/book answers the start position with legal moves; variety 0 is deterministic   0.00s
+  PASS  book/moves marked '?' are known but never played             0.00s
+  PASS  book/book is silent outside known positions and beyond Book Depth   0.00s
+  PASS  book/missing book file: no book, no error                    0.00s
+  PASS  book/UCI: book for clock games and movetime, never for depth/nodes/infinite   0.08s
+  PASS  book/rare first moves and dubious replies are known but never played   0.01s
+  PASS  book/UCI lists the book and tablebase options                0.00s
+  PASS  egtb/egtb: KQK mate in one and KQK stalemate trap are exact   0.00s
+  PASS  egtb/egtb: KRK win is found and within the 31-ply KRK maximum   0.00s
+  PASS  egtb/egtb: colour-flipped positions give the same result     0.00s
+  PASS  egtb/egtb: KPK defence, only Ke8 draws (tablebase agrees)    0.00s
+  PASS  egtb/egtb: search plays the fastest tablebase win and reports the mate   0.00s
+  PASS  egtb/egtb: following the tables converts KBNK in exactly the stored distance   0.04s
+  PASS  egtb/egtb: random won positions are converted in exactly the table's distance   0.16s
+  PASS  egtb/egtb: 'Use EGTB false' and a missing path fall back to search   0.00s
+  PASS  uci/uci handshake lists id and options                       0.00s
+  PASS  uci/isready and unknown commands                             0.00s
+  PASS  uci/position + go returns a legal bestmove                   0.00s
+  PASS  uci/position fen with moves                                  0.00s
+  PASS  uci/finds mate in one and reports it                         0.00s
+  PASS  uci/invalid FEN and illegal moves are reported, state kept   0.00s
+  PASS  uci/go with no legal move answers bestmove 0000              0.00s
+  PASS  uci/go movetime and clock-based searches return promptly     0.00s
+  PASS  uci/go infinite holds bestmove until stop                    0.72s
+  PASS  uci/pending bestmove is released on quit and on EOF          0.85s
+  PASS  uci/go perft and perft command                               0.01s
+  PASS  uci/setoption Hash resizes the table; Clear Hash and others accepted   0.00s
+  PASS  uci/setoption parses multi-word names and clamps values      0.00s
+  PASS  uci/ucinewgame resets the position                           0.00s
+  PASS  uci/parse_go reads all parameters                            0.00s
+  PASS  uci/engine survives garbage input                            0.56s
+  PASS  uci/end-to-end: real engine process over a pipe              0.00s
+  PASS  uci/console: play a move, engine replies, undo, new, quit    0.00s
+  PASS  uci/console: engine moves first when it has White; game over is reported   0.00s
+  PASS  tools/match opening suite: at least 100 openings, every move legal   0.06s
+  PASS  tools/tactical suite: at least 100 legal positions with legal solutions   0.02s
+  PASS  tools/tactical suite: mirrored twins evaluate like their originals   0.02s
+  PASS  tools/tactical suite: every mate in 1 is found at depth 2    0.06s
+
+170 passed, 0 failed, 0 skipped  (40.9s)

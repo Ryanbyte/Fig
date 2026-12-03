@@ -1,0 +1,140 @@
+# Flank openings and rare first moves: 1.c4, 1.Nf3, 1.g3, 1.b3, 1.f4, 1.b4, 1.Nc3, 1.e3, 1.d3 and others
+
+# English: 1...e5
+c4 e5 Nc3 Nf6 Nf3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nb6 O-O Be7 d3 O-O Be3 Be6 Rc1 f5 Na4 Nxa4 Qxa4
+c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bb4 Bg2 O-O O-O e4 Ng5 Bxc3 bxc3 Re8 f3 exf3 Nxf3 d5 cxd5 Qxd5
+c4 e5 Nc3 Nf6 Nf3 Nc6 e3 Bb4 Qc2 Bxc3 Qxc3 Qe7 a3 a5 d3 d5 cxd5 Nxd5
+c4 e5 Nc3 Nf6 Nf3 Nc6 d4 exd4 Nxd4 Bb4 Bg5 h6 Bh4 Bxc3+ bxc3 Ne5
+c4 e5 Nc3 Nf6 g3 d5 cxd5 Nxd5 Bg2 Nb6 Nf3 Nc6 O-O Be7 d3 O-O a3 Be6 b4 a5 b5 Nd4
+c4 e5 Nc3 Nf6 g3 Bb4 Bg2 O-O e4 Bxc3 bxc3 c6 Ne2 d5 cxd5 cxd5 exd5 Nxd5
+c4 e5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 Rb1 a5 a3 f5 b4 axb4 axb4 Nf6 b5 Ne7
+c4 e5 Nc3 Nc6 g3 g6 Bg2 Bg7 e3 d6 Nge2 Nge7 O-O O-O d3 Be6 Nd5
+c4 e5 Nc3 Nc6 Nf3 f5 d4 e4 Bg5 Nf6 e3 Be7 Be2 O-O Nd2 d6
+c4 e5 Nc3 Bb4 Nd5 Be7 d4 d6 e4 Nf6 Nxe7 Qxe7 f3 O-O Ne2 c6
+c4 e5 Nc3 d6 g3 f5 Bg2 Nf6 d3 Be7 e3 O-O Nge2 c6 O-O Na6
+c4 e5 g3 Nf6 Bg2 d5 cxd5 Nxd5 Nc3 Nb6 Nf3 Nc6 O-O Be7 d3 O-O a3 Be6 b4
+c4 e5 g3 c6 Nf3 e4 Nd4 d5 cxd5 Qxd5 Nc2 Nf6 Nc3 Qh5 h3 Bc5
+c4 e5 e3 Nf6 Nc3 d5 cxd5 Nxd5 Nf3 Nc6 Bb5 Nxc3 bxc3 Bd6
+c4 e5 d3 Nf6 Nc3 Bb4 Bd2 O-O Nf3 Re8 e3
+# English: 1...c5, 1...Nf6, 1...e6, 1...c6, 1...g6, 1...f5, 1...b6
+c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 Nf3 e6 O-O Nge7 d3 O-O Bd2 d5 a3 b6 Rb1 Bb7
+c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 e3 e5 Nge2 Nge7 O-O O-O d3 d6 Rb1 Be6 Nd5 Rb8
+c4 c5 Nf3 Nf6 Nc3 d5 cxd5 Nxd5 e4 Nb4 Bc4 Nd3+ Ke2 Nf4+ Kf1 Ne6 b4 cxb4 Nd5 g6
+c4 c5 Nf3 Nf6 Nc3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nc7 O-O e5 d3 Be7 Nd2 Bd7
+c4 c5 Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 Nc3 Be7 d4 cxd4 Qxd4 d6 Rd1 a6 b3 Nbd7
+c4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e6 g3 Qb6 Nb3 Ne5 e4 Bb4 Qe2 O-O
+c4 c5 g3 g6 Bg2 Bg7 Nc3 Nc6 a3 e6 Rb1 Nge7 b4 cxb4 axb4 d5
+c4 c5 b3 Nf6 Bb2 g6 Bxf6 exf6 Nc3 Bg7 g3 Nc6 Bg2 f5 e3 O-O Nge2 a6
+c4 Nf6 Nc3 e5 Nf3 Nc6 g3 Bb4 Bg2 O-O O-O e4 Ng5 Bxc3 bxc3 Re8 f3 e3
+c4 Nf6 Nc3 e6 e4 d5 e5 d4 exf6 dxc3 bxc3 Qxf6 d4 c5 Nf3 h6 Bd3 cxd4 cxd4 Bb4+ Bd2 Bxd2+ Qxd2 Nc6
+c4 Nf6 Nc3 e6 Nf3 d5 d4 Be7 Bg5 O-O e3 h6 Bh4 b6
+c4 Nf6 Nc3 c5 g3 d5 cxd5 Nxd5 Bg2 Nc7 Nf3 Nc6 O-O e5 d3 Be7 Nd2 Bd7
+c4 Nf6 Nc3 g6 e4 d6 d4 Bg7 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7
+c4 Nf6 Nc3 d5 cxd5 Nxd5 g3 g6 Bg2 Nxc3 bxc3 Bg7 Rb1 Nd7 Nf3 O-O O-O c5
+c4 Nf6 Nf3 g6 g3 Bg7 Bg2 O-O O-O d6 Nc3 e5 d3 Nc6 Rb1 a5 a3 h6 b4 axb4 axb4 Be6
+c4 Nf6 Nf3 e6 g3 d5 Bg2 Be7 O-O O-O b3 c5 cxd5 Nxd5 Bb2 Nc6 Nc3 Bf6
+c4 Nf6 Nf3 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3 Qxc3 b6 e3 Bb7 Be2 d6 O-O Nbd7 b4 Ne4 Qc2 f5
+c4 Nf6 Nf3 b6 g3 Bb7 Bg2 e6 O-O Be7 Nc3 O-O Re1 d5 cxd5 exd5 d4 Ne4
+c4 Nf6 Nf3 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 O-O O-O d4 cxd4 Nxd4 Nxd4 Qxd4 d6 Qd3 a6
+c4 Nf6 g3 e5 Bg2 d5 cxd5 Nxd5 Nc3 Nb6 Nf3 Nc6 O-O Be7 d3 O-O a3 Be6 b4
+c4 Nf6 g3 c6 Nf3 d5 b3 Bf5 Bg2 e6 O-O Nbd7 Bb2 h6 d3 Be7
+c4 e6 Nc3 d5 d4 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Qc2 Nbd7 Bd3 O-O Nge2 Re8 O-O Nf8
+c4 e6 Nf3 d5 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 Bb2 Nc6 e3 b6 Nc3 Bb7
+c4 e6 Nf3 d5 b3 Nf6 Bb2 Be7 e3 O-O Be2 c5 O-O Nc6 cxd5 exd5 d4 b6
+c4 e6 g3 d5 Bg2 Nf6 Nf3 Be7 O-O O-O d4 dxc4 Qc2 a6 Qxc4 b5 Qc2 Bb7
+c4 c6 Nf3 d5 e3 Nf6 Nc3 e6 b3 Nbd7 Bb2 Bd6 d4 O-O Bd3 b6 O-O Bb7 Qc2 c5
+c4 c6 Nf3 d5 b3 Nf6 g3 Bf5 Bg2 e6 Bb2 Nbd7 O-O h6 d3 Be7 Nbd2 O-O
+c4 c6 e4 d5 exd5 cxd5 cxd5 Nf6 Nc3 Nxd5 Nf3 Nc6 Bb5 e6 O-O Be7 d4 O-O
+c4 g6 Nc3 Bg7 g3 c5 Bg2 Nc6 e3 e6 Nge2 Nge7 d4 cxd4 Nxd4 d5 cxd5 exd5 O-O O-O
+c4 g6 d4 Bg7 Nc3 d6 e4 Nf6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7
+c4 f5 Nc3 Nf6 g3 g6 Bg2 Bg7 Nf3 O-O O-O d6 d4 Qe8 d5 Na6 Rb1 c5 dxc6 bxc6 b4 Nc7
+c4 f5 Nf3 Nf6 g3 e6 Bg2 Be7 O-O O-O Nc3 d6 d4 Qe8 b3 a5 Bb2 Na6
+c4 b6!? Nc3 Bb7 e4 e6 Nf3 Bb4 Bd3 c5 O-O Ne7 Qe2 O-O e5 Ng6
+c4 Nc6!? Nc3 e5 g3 g6 Bg2 Bg7 d3 d6 Rb1 a5 a3 Nge7 b4 axb4 axb4 O-O
+c4 d6 Nc3 e5 g3 c6 Bg2 Nf6 Nf3 Be7 O-O O-O d4 Nbd7 e4 Re8
+c4 d5 cxd5 Qxd5 Nc3 Qd8 d4 Nf6 Nf3 Bf5 Bf4 e6 e3 c6 Be2 Nbd7
+c4 e5 Nc3 Nf6 e4 Bc5 g3 d6 Bg2 Nc6 Nge2 Ng4 O-O Nd4
+c4 c5 e4 Nc6 Nc3 g6 g3 Bg7 Bg2 d6 Nge2 e5 d3 Nge7 O-O O-O
+# Reti and King's Indian Attack
+Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 Nbd7 Nbd2 e5 e4 dxe4 dxe4 Bc5 h3 Bh5 c3 O-O Qc2
+Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 d3 e6 Nbd2 h6 b3 Be7 Bb2 O-O c4 a5 a3 Bh7
+Nf3 d5 g3 Nf6 Bg2 g6 O-O Bg7 d3 O-O Nbd2 c5 e4 Nc6 Re1 e5 exd5 Nxd5 Nc4 f6
+Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 d3 O-O Nbd2 c5 e4 Nc6 Re1 b5 e5 Nd7 Nf1 a5 h4 b4
+Nf3 d5 g3 Bg4 Bg2 Nd7 c4 c6 cxd5 cxd5 Qb3 Ngf6 Nc3 e6 d3 Bc5
+Nf3 d5 c4 e6 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 Bb2 Nc6 e3 b6 Nc3 Bb7 cxd5 Nxd5 Nxd5 Qxd5
+Nf3 d5 c4 c6 b3 Nf6 g3 Bf5 Bg2 e6 Bb2 Nbd7 O-O h6 d3 Be7 Nbd2 O-O
+Nf3 d5 c4 d4 e3 Nc6 exd4 Nxd4 Nxd4 Qxd4 Nc3 c6 d3 e5 Be3 Qd7 d4 exd4 Bxd4 Nf6
+Nf3 d5 c4 d4 b4 g6 Bb2 Bg7 g3 Nf6 Bg2 O-O O-O c5 d3 a5
+Nf3 d5 c4 dxc4 e3 Nf6 Bxc4 e6 O-O c5 b3 Nc6 Bb2 a6 a4 Be7 d4 O-O
+Nf3 d5 d4 Nf6 c4 e6 Nc3 Be7 Bf4 O-O e3 c5 dxc5 Bxc5 a3 Nc6 Qc2 Qa5
+Nf3 d5 b3 Nf6 Bb2 e6 e3 Be7 c4 O-O Nc3 c5 cxd5 exd5 d4 b6
+Nf3 d5 e3 Nf6 c4 e6 b3 Be7 Bb2 O-O Nc3 c5 cxd5 exd5 d4
+Nf3 Nf6 c4 g6 Nc3 Bg7 e4 d6 d4 O-O Be2 e5 O-O Nc6 d5 Ne7
+Nf3 Nf6 c4 e6 Nc3 d5 d4 Be7 Bg5 h6 Bh4 O-O e3 b6 Be2 Bb7 Bxf6 Bxf6 cxd5 exd5
+Nf3 Nf6 c4 c5 Nc3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nc7 O-O e5 d3 Be7
+Nf3 Nf6 g3 g6 Bg2 Bg7 O-O O-O d3 d6 c4 e5 Nc3 Nc6 Rb1 a5 a3 h6 b4 axb4 axb4 Be6
+Nf3 Nf6 g3 d5 Bg2 c6 O-O Bg4 d3 Nbd7 Nbd2 e5 e4 dxe4 dxe4 Be7 h3 Bh5
+Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 c4 Be7 Nc3 O-O Re1 d5 cxd5 exd5 d4 Na6
+Nf3 Nf6 b3 g6 Bb2 Bg7 g3 O-O Bg2 d6 d4 e5 dxe5 Ng4 O-O Nc6
+Nf3 Nf6 d4 e6 c4 b6 g3 Ba6 b3 Bb4+ Bd2 Be7 Bg2 c6 Bc3 d5
+Nf3 c5 c4 Nc6 Nc3 e5 e3 Nf6 d4 e4 Nd2 cxd4 exd4 Bb4 d5 Ne5 Ndxe4 Nxe4 a3 Bxc3+
+Nf3 c5 c4 Nf6 Nc3 Nc6 g3 g6 Bg2 Bg7 O-O O-O d4 cxd4 Nxd4 Nxd4 Qxd4 d6 Qd3 a6
+Nf3 c5 g3 b6 Bg2 Bb7 O-O e6 c4 Nf6 Nc3 Be7 d4 cxd4 Qxd4 d6
+Nf3 c5 e4 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 e5 Nb3 Be6 f3 Be7
+Nf3 g6 c4 Bg7 d4 Nf6 Nc3 O-O e4 d6 Be2 e5 O-O Nc6 d5 Ne7
+Nf3 g6 e4 Bg7 d4 d6 Bc4 Nf6 Qe2 O-O O-O Bg4 c3 Nc6
+Nf3 e6 c4 Nf6 g3 d5 Bg2 Be7 O-O O-O b3 c5 Bb2 Nc6 e3 b6
+Nf3 c6 c4 d5 e3 Nf6 Nc3 e6 b3 Nbd7 Bb2 Bd6 d4 O-O Bd3 b6
+Nf3 f5 d4 Nf6 g3 g6 Bg2 Bg7 O-O O-O c4 d6 Nc3 Qe8 d5 Na6 Rb1 c5
+Nf3 f5 d3 Nf6 e4 fxe4 dxe4 e5 Bc4 Bc5 O-O d6 Nc3 Nc6
+Nf3 d6 d4 Bg4 c4 Nd7 e4 e5 Be2 Ngf6 Nc3 Be7 O-O O-O Be3 c6
+Nf3 Nc6!? d4 d5 c4 Bg4 cxd5 Bxf3 gxf3 Qxd5 e3 e5 Nc3 Bb4
+Nf3 b6!? e4 Bb7 Nc3 e6 d4 Bb4 Bd3 Nf6 Qe2 d5 exd5 Qxd5 O-O
+Nf3 e5? Nxe5 d6 Nf3 Nf6 d4 Be7 c4 O-O Nc3 Re8
+# 1.g3, 1.b3 (occasional), then rare first moves kept only so the engine can answer them as Black (? = never played as White)
+g3!? d5 Bg2 Nf6 Nf3 c6 O-O Bg4 d3 Nbd7 Nbd2 e5 e4 dxe4 dxe4 Bc5 h3 Bh5
+g3!? d5 Bg2 e5 d3 Nf6 Nf3 Nc6 O-O Be7 c4 O-O cxd5 Nxd5 Nc3 Nb6
+g3!? e5 Bg2 d5 d3 Nf6 Nf3 Nc6 O-O Be7 c4 O-O cxd5 Nxd5 Nc3 Nb6
+g3!? Nf6 Bg2 d5 Nf3 g6 O-O Bg7 d3 O-O Nbd2 c5 e4 Nc6
+g3!? g6 Bg2 Bg7 e4 c5 Ne2 Nc6 O-O e6 d3 Nge7 c3 O-O
+g3!? c5 Bg2 Nc6 e4 g6 d3 Bg7 f4 d6 Nf3 e6 O-O Nge7 c3 O-O
+b3!? e5 Bb2 Nc6 e3 d5 Bb5 Bd6 Nf3 Qe7 c4 Nf6 cxd5 Nxd5 a3 O-O
+b3!? e5 Bb2 Nc6 c4 Nf6 e3 d5 cxd5 Nxd5 a3 Bd6 Qc2 O-O Nf3 Qe7
+b3!? d5 Bb2 Nf6 e3 e6 Nf3 Be7 c4 O-O Be2 c5 O-O Nc6 cxd5 exd5 d4 b6
+b3!? Nf6 Bb2 g6 e4 d6 d4 Bg7 Nd2 O-O Ngf3 c5 dxc5 dxc5 Bc4 Nc6
+b3!? c5 Bb2 Nc6 e3 e5 Bb5 d6 f4 Nf6 Nf3 Be7 O-O O-O
+f4? d5 Nf3 g6 e3 Bg7 Be2 Nf6 O-O O-O d3 c5 Qe1 Nc6 Nc3 d4 Nd1
+f4? d5 Nf3 Nf6 e3 g6 b3 Bg7 Bb2 O-O Be2 c5 O-O Nc6 Qe1 d4 Na3 Nb4
+f4? Nf6 Nf3 g6 e3 Bg7 Be2 O-O O-O d6 d3 c5 Qe1 Nc6 Nc3 e5
+f4? c5 Nf3 Nc6 e3 g6 Be2 Bg7 O-O Nf6 d3 O-O c3 d6 Na3 Rb8
+f4? e5 fxe5 d6 exd6 Bxd6 Nf3 Nf6 d4 Ne4 e3 Qh4+ g3 Nxg3 hxg3 Qxg3+ Kd2 Qg2+ Be2
+f4? e5 fxe5 d6 exd6 Bxd6 Nf3 g5 d4 g4 Ne5 Bxe5 dxe5 Qxd1+ Kxd1 Nc6 Bf4 Be6
+b4? e5 Bb2 Bxb4 Bxe5 Nf6 e3 O-O Nf3 d5 Be2 Nc6 Bb2 Re8 O-O Bd6
+b4? e5 a3 d5 Bb2 Bd6 e3 Nf6 c4 dxc4 Bxc4 O-O Nf3 Qe7
+b4? d5 Bb2 Nf6 e3 e6 b5 c5 Nf3 Be7 c4 O-O
+b4? Nf6 Bb2 e6 b5 d5 e3 c5 Nf3 Be7 c4 O-O
+Nc3? d5 e4 d4 Nce2 e5 Ng3 Be6 c3 c5 Nf3 Nc6
+Nc3? d5 e4 dxe4 Nxe4 e5 Nf3 Nd7 d4 exd4 Qxd4 Ngf6 Bg5 Be7
+Nc3? e5 e4 Nf6 f4 d5 fxe5 Nxe4 Nf3 Be7 d4 O-O Bd3 f5 exf6 Bxf6
+Nc3? Nf6 d4 d5 Bg5 Nbd7 f3 c6 e4 dxe4 fxe4 e5 d5 h6 Bh4 Bb4
+Nc3? c5 e4 Nc6 g3 g6 Bg2 Bg7 d3 d6 f4 e6 Nf3 Nge7 O-O O-O
+e3? e5 c4 Nf6 Nc3 d5 cxd5 Nxd5 Nf3 Nc6 Bb5 Nxc3 bxc3 Bd6 d4 O-O
+e3? d5 d4 Nf6 Nf3 e6 c4 Be7 Nc3 O-O Bd3 c5 O-O cxd4 exd4 dxc4 Bxc4 Nc6
+e3? Nf6 d4 d5 c4 e6 Nc3 Be7 Nf3 O-O Bd3 c5 O-O cxd4 exd4 dxc4 Bxc4
+d3? d5 Nf3 Nf6 g3 c6 Bg2 Bg4 O-O Nbd7 Nbd2 e5 e4 dxe4 dxe4 Bc5 h3 Bh5
+d3? e5 e4 Nf6 Nf3 Nc6 c3 d5 Nbd2 Bc5 Be2 O-O O-O a5
+d3? e5 g3 d5 Nf3 Nc6 Bg2 Nf6 O-O Be7 c4 O-O cxd5 Nxd5 Nc3 Nb6
+c3? e5 d4 exd4 cxd4 d5 Nc3 Nf6 Bg5 Be7 e3 O-O Bd3 c6 Nge2
+c3? d5 d4 Nf6 Bf4 c5 e3 Nc6 Nd2 e6 Ngf3 Bd6 Bg3 O-O Bd3 Qe7
+a3? e5 c4 Nf6 Nc3 d5 cxd5 Nxd5 e3 Nxc3 bxc3 Bd6 d4 O-O Nf3 Nd7
+a3? d5 d4 Nf6 Nf3 e6 c4 dxc4 e3 c5 Bxc4 a6 O-O b5 Ba2 Bb7
+h3? e5 c4 Nf6 Nc3 Bb4 e3 O-O Nge2 c6 a3 Ba5
+h3? d5 d4 Nf6 c4 e6 Nc3 Be7 Nf3 O-O Bf4 c5
+a4? e5 e4 Nf6 Nc3 Bc5 Nf3 d6 Bc4 O-O d3 c6
+g4? d5 Bg2 Bxg4 c4 c6 cxd5 cxd5 Qb3 Nc6 Qxb7 Bd7 Qb3 Nf6 Nc3 e6
+g4? e5 Bg2 d5 c4 c6 cxd5 cxd5 Qb3 Nf6 Nc3 Nc6 g5 d4
+Nh3? d5 g3 e5 f4 Bxh3 Bxh3 exf4 O-O fxg3 hxg3 Qd6
+Na3? e5 c4 Nf6 g3 d5 cxd5 Nxd5 Bg2 Nc6 Nc2 Be6
+h4? d5 d4 c5 e3 Nc6 dxc5 e5 Bb5 Bxc5
+f3? e5 e4 Nf6 Nc3 Bc5 Nge2 d5 exd5 Nxd5
+e4 e5 Ke2? d5 exd5 Qxd5 Ke1 Qe4+ Qe2 Qxe2+ Bxe2 Nc6

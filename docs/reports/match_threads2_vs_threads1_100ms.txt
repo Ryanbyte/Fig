@@ -1,0 +1,10 @@
+match: A=.  B=.  100 ms/move  openings=148  max games=150  no SPRT  concurrency=1  (Lua 5.4)
+  A overrides: threads=2
+------------------------------------------------------------------------------
+RESULT A=. B=. 100 ms/move: +59 =61 -30  (150 games)  score 59.7%  Elo +68.0 [+26.7, +111.4]  LOS 99.9%  LLR 0.76 [-2.94, 2.94]
+pair scores (A): 0:5 0.5:8 1:23 1.5:31 2:8
+terminations: adjudicated draw=23, adjudicated win=88, checkmate=1, fifty-move rule=2, insufficient material=2, threefold repetition=34
+
+real	12m59.108s
+user	19m6.009s
+sys	0m1.649s

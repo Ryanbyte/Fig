@@ -1,0 +1,9 @@
+match: A=.  B=versions/v2.0  5000 nodes/move  openings=148  max games=296  no SPRT  concurrency=2  (Lua 5.4)
+worker 0 log:
+fig: building the C search core (one time)...
+worker 1 log:
+fig: building the C search core (one time)...
+------------------------------------------------------------------------------
+RESULT A=. B=versions/v2.0 5000 nodes/move: +107 =83 -106  (296 games)  score 50.2%  Elo +1.2 [-10.0, +12.4]  LOS 52.7%  LLR -0.20 [-2.94, 2.94]
+pair scores (A): 0:0 0.5:2 1:143 1.5:3 2:0
+terminations: checkmate=213, fifty-move rule=12, insufficient material=8, stalemate=3, threefold repetition=60

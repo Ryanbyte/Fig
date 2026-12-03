@@ -1,0 +1,104 @@
+# 1.d4 Nf6: Nimzo-Indian, Queen's Indian, Bogo-Indian, Catalan, King's Indian, Gruenfeld, Benoni, Benko, Budapest, Old Indian
+
+# Nimzo-Indian
+d4 Nf6! c4! e6! Nc3! Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O Nc6 a3 Bxc3 bxc3 dxc4 Bxc4 Qc7 Bd3 e5 Qc2 Re8 e4 exd4 cxd4 Bg4
+d4 Nf6 c4! e6 Nc3! Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O dxc4 Bxc4 Nbd7 Qe2 b6 Rd1 cxd4 exd4 Bb7 Bg5 Rc8 Rac1 Bxc3 bxc3
+d4 Nf6 c4! e6 Nc3! Bb4 e3 O-O Nge2 d5 a3 Be7 cxd5 exd5 g3 c6 Bg2 Nbd7 O-O Re8
+d4 Nf6 c4! e6 Nc3! Bb4 e3 b6 Bd3 Bb7 Nf3 O-O O-O d5 cxd5 exd5 a3 Bd6 b4 a6 Qb3 Qe7
+d4 Nf6 c4! e6 Nc3! Bb4 e3 c5 Bd3 Nc6 Nf3 Bxc3+ bxc3 d6 e4 e5 d5 Ne7 Nh4 h6 f4 Ng6
+d4 Nf6 c4! e6 Nc3! Bb4 Qc2 O-O a3 Bxc3+ Qxc3 b6 Bg5 Bb7 e3 d6 f3 Nbd7 Bd3 c5 Ne2 Rc8 O-O h6 Bh4 cxd4
+d4 Nf6 c4! e6 Nc3! Bb4 Qc2 O-O a3 Bxc3+ Qxc3 d5 Nf3 dxc4 Qxc4 b6 Bf4 Ba6 Qa4 c5
+d4 Nf6 c4! e6 Nc3! Bb4 Qc2 d5 a3 Bxc3+ Qxc3 Ne4 Qc2 c5 dxc5 Nc6 cxd5 exd5 Nf3 Bf5 b4 O-O
+d4 Nf6 c4! e6 Nc3! Bb4 Qc2 c5 dxc5 O-O a3 Bxc5 Nf3 b6 Bg5 Bb7 e3 Be7 Be2 d6
+d4 Nf6 c4! e6 Nc3! Bb4 Qc2 Nc6 Nf3 d6 a3 Bxc3+ Qxc3 a5 b3 O-O Bb2 Qe7
+d4 Nf6 c4! e6 Nc3! Bb4 f3 d5 a3 Bxc3+ bxc3 c5 cxd5 Nxd5 dxc5 f5 e4 fxe4 fxe4 Qh4+ Kd2 Nf6 Ke2
+d4 Nf6 c4! e6 Nc3! Bb4 f3 c5 d5 b5 e4 d6 Nge2 O-O
+d4 Nf6 c4! e6 Nc3! Bb4 a3 Bxc3+ bxc3 c5 e3 b6 Bd3 Bb7 f3 Nc6 Ne2 O-O e4 Ne8
+d4 Nf6 c4! e6 Nc3! Bb4 Bg5 h6 Bh4 c5 d5 d6 e3 Bxc3+ bxc3 e5 Qc2 Nbd7 Bd3 Qe7
+d4 Nf6 c4! e6 Nc3! Bb4 Nf3 c5 g3 cxd4 Nxd4 O-O Bg2 d5 cxd5 Nxd5 Qb3 Qa5 Bd2 Nc6 Nxc6 bxc6 O-O Bxc3 bxc3 Ba6
+d4 Nf6 c4! e6 Nc3! Bb4 Nf3 b6 Bg5 Bb7 e3 h6 Bh4 g5 Bg3 Ne4 Nd2 Nxc3 bxc3 Bxc3 Rc1 Bb4
+d4 Nf6 c4! e6 Nc3! Bb4 Nf3 O-O Qb3 c5 dxc5 Na6 e3 Nxc5 Qc2 b6 Be2 Bb7 O-O
+d4 Nf6 c4! e6 Nc3! Bb4 Qb3 c5 dxc5 Nc6 Nf3 Ne4 Bd2 Nxd2 Nxd2 O-O e3 Bxc5
+d4 Nf6 c4! e6 Nc3! Bb4 g3 c5 Nf3 cxd4 Nxd4 O-O Bg2 d5 cxd5 Nxd5 Qb3 Qa5
+# Queen's Indian
+d4 Nf6 c4! e6 Nf3! b6 g3 Ba6 b3 Bb4+ Bd2 Be7 Bg2 c6 Bc3 d5 Ne5 Nfd7 Nxd7 Nxd7 Nd2 O-O O-O Rc8 e4 c5
+d4 Nf6 c4! e6 Nf3! b6 g3 Ba6 Qc2 c5 Bg2 Bb7 O-O cxd4 Nxd4 Bxg2 Kxg2 Qc7 Nc3 Qxc4 Rd1 Nc6
+d4 Nf6 c4! e6 Nf3! b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 Ne4 Bd2 Bf6 Rc1 c5 d5 exd5 cxd5 Nxd2 Nxd2 d6 Nde4 Be7
+d4 Nf6 c4! e6 Nf3! b6 g3 Bb7 Bg2 Bb4+ Bd2 a5 O-O O-O Bg5 Be7 Nc3 Ne4 Bxe7 Qxe7
+d4 Nf6 c4! e6 Nf3! b6 a3 Bb7 Nc3 d5 cxd5 Nxd5 Qc2 Nxc3 bxc3 Be7 e4 O-O Bd3 c5 O-O Qc8 Qe2 Ba6
+d4 Nf6 c4! e6 Nf3! b6 a3 Ba6 Qc2 Bb7 Nc3 c5 e4 cxd4 Nxd4 Bc5 Nb3 Nc6 Bg5 h6 Bh4 Be7
+d4 Nf6 c4! e6 Nf3! b6 e3 Bb7 Bd3 d5 O-O Bd6 Nc3 O-O b3 Nbd7 Bb2 a6
+d4 Nf6 c4! e6 Nf3! b6 Nc3 Bb4 Bg5 Bb7 e3 h6 Bh4 g5 Bg3 Ne4 Nd2 Nxc3 bxc3 Bxc3 Rc1 Bb4 h4 g4
+d4 Nf6 c4! e6 Nf3! b6 Bf4 Bb7 e3 Bb4+ Nfd2 O-O a3 Be7 Nc3 d5 cxd5 exd5
+# Bogo-Indian
+d4 Nf6 c4! e6 Nf3! Bb4+ Bd2 Qe7 g3 Nc6 Bg2 Bxd2+ Nbxd2 d6 O-O O-O e4 e5 d5 Nb8 b4 a5
+d4 Nf6 c4! e6 Nf3! Bb4+ Bd2 Bxd2+ Qxd2 O-O Nc3 d5 e3 Qe7 Rc1 Rd8 Qc2 Nbd7
+d4 Nf6 c4! e6 Nf3! Bb4+ Bd2 a5 g3 d5 Qc2 Nc6 Bg2 dxc4 Qxc4 Qd5 Qd3 Qe4
+d4 Nf6 c4! e6 Nf3! Bb4+ Nbd2 b6 a3 Bxd2+ Bxd2 Bb7 Bg5 d6 e3 Nbd7 Bd3 h6 Bh4 O-O O-O c5
+d4 Nf6 c4! e6 Nf3! Bb4+ Nbd2 O-O a3 Be7 e4 d5 e5 Nfd7 Bd3 c5 h4
+d4 Nf6 c4! e6 Nf3! c5 d5 exd5 cxd5 d6 Nc3 g6 Nd2 Bg7 e4 O-O Be2 Na6 O-O Nc7
+d4 Nf6 c4! e6 Nf3! d5 Nc3 Bb4 cxd5 exd5 Bg5 Nbd7 e3 c5 Bd3 Qa5 Qc2 c4 Bf5 O-O O-O
+# Catalan
+d4 Nf6 c4! e6 g3 d5 Bg2 Be7 Nf3 O-O O-O dxc4 Qc2 a6 a4 Bd7 Qxc4 Bc6 Bg5 Bd5 Qd3 Be4 Qd1 Nbd7 Nbd2 Bg6
+d4 Nf6 c4! e6 g3 d5 Bg2 Be7 Nf3 O-O O-O c6 Qc2 b6 Bf4 Ba6 Nbd2 Nbd7 b3 Rc8 e4 c5
+d4 Nf6 c4! e6 g3 d5 Bg2 dxc4 Nf3 c5 O-O Nc6 Qa4 Bd7 Qxc4 b5 Qd3 Rc8 dxc5 Bxc5
+d4 Nf6 c4! e6 g3 d5 Bg2 dxc4 Nf3 Nc6 Qa4 Bb4+ Bd2 Nd5 Bxb4 Ndxb4 a3 Nd5 Qxc4 Nb6
+d4 Nf6 c4! e6 g3 d5 Bg2 Bb4+ Bd2 Be7 Nf3 O-O O-O c6 Qc2 Nbd7 Rd1 b6 Bf4 Ba6
+d4 Nf6 c4! e6 g3 Bb4+ Bd2 Be7 Bg2 d5 Nf3 O-O O-O c6 Qc2 b6 Rd1 Ba6 b3 Nbd7
+d4 Nf6 c4! e6 g3 c5 d5 exd5 cxd5 d6 Nc3 g6 Bg2 Bg7 Nf3 O-O O-O Re8 Bf4 Na6
+# King's Indian
+d4 Nf6 c4! g6! Nc3! Bg7! e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Nd3 f5 Bd2 Nf6 f3 f4 g4 g5 c5 Ng6
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 b4 Nh5 Re1 f5 Ng5 Nf6 Bf3 c6
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nf3 O-O Be2 e5 O-O Na6 Be3 Ng4 Bg5 Qe8 dxe5 dxe5 h3 h6 Bd2 Nf6 Be3 Nh5
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nf3 O-O Be2 e5 d5 a5 Bg5 h6 Bh4 Na6 Nd2 Qe8 O-O Nh7
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nf3 O-O Be2 e5 dxe5 dxe5 Qxd8 Rxd8 Bg5 Re8 Nd5 Nxd5 cxd5 c6 Bc4 cxd5 Bxd5 Nd7
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nf3 O-O Be2 c5 O-O cxd4 Nxd4 Nc6 Be3 Bd7 f3 Nxd4 Bxd4 Bc6
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nf3 O-O h3 e5 d5 a5 Bg5 Na6 g4 Nc5 Nd2 h6 Be3
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 f3 O-O Be3 e5 d5 c6 Qd2 cxd5 cxd5 a6 g4 Nbd7 Nge2 h5 h3 Nh7 O-O-O
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 f3 O-O Be3 c5 Nge2 Nc6 d5 Ne5 Ng3 e6 Be2 exd5 cxd5 a6 a4 Nh5
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 f3 O-O Be3 Nc6 Nge2 a6 Qd2 Rb8 Rc1 b5 cxb5 axb5 d5 Ne5
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 f4 O-O Nf3 c5 d5 e6 Be2 exd5 cxd5 Bg4 O-O Nbd7 h3 Bxf3 Bxf3 Re8
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Be2 O-O Bg5 c5 d5 h6 Be3 e6 dxe6 Bxe6 Bxh6 Bxc4
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Be2 O-O Bg5 Na6 Qd2 e5 d5 c6 f3 cxd5 cxd5 Bd7
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Nge2 O-O Ng3 e5 d5 a5 Be2 Na6 h4 h5 Bg5 Qe8
+d4 Nf6 c4! g6 Nc3! Bg7! e4 d6 Bd3 O-O Nge2 Nc6 O-O e5 d5 Nd4 Nxd4 exd4 Ne2 c5
+d4 Nf6 c4! g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nbd7 Nc3 e5 e4 c6 h3 Qb6 c5 dxc5 dxe5 Ne8
+d4 Nf6 c4! g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nc6 Nc3 a6 h3 Rb8 e4 b5 cxb5 axb5
+d4 Nf6 c4! g6 Nf3 Bg7 g3 O-O Bg2 c6 Nc3 d5 cxd5 cxd5 Ne5 e6 O-O Nfd7
+d4 Nf6 c4! g6 Nf3 Bg7 Nc3 O-O Bg5 d6 e3 c5 d5 h6 Bh4 e5
+# Gruenfeld
+d4 Nf6 c4! g6 Nc3! d5! cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Nf3 c5 Rb1 O-O Be2 cxd4 cxd4 Qa5+ Bd2 Qxa2 O-O Bg4 Bg5 h6 Be3 Nc6
+d4 Nf6 c4! g6 Nc3! d5! cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O b6 dxc5 Qc7
+d4 Nf6 c4! g6 Nc3! d5! cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Be3 c5 Qd2 Qa5 Rc1 cxd4 cxd4 Qxd2+ Kxd2 O-O d5 Rd8 Ke1 e6
+d4 Nf6 c4! g6 Nc3! d5! Nf3 Bg7 Qb3 dxc4 Qxc4 O-O e4 a6 e5 b5 Qb3 Nfd7 e6 fxe6 Be3 Nf6
+d4 Nf6 c4! g6 Nc3! d5! Nf3 Bg7 Qb3 dxc4 Qxc4 O-O e4 Bg4 Be3 Nfd7 Qb3 Nb6 Rd1 Nc6 d5 Ne5
+d4 Nf6 c4! g6 Nc3! d5! Nf3 Bg7 Bg5 Ne4 cxd5 Nxg5 Nxg5 e6 Nf3 exd5 e3 O-O Be2 c6
+d4 Nf6 c4! g6 Nc3! d5! Nf3 Bg7 Bf4 O-O e3 c5 dxc5 Qa5 Rc1 dxc4 Bxc4 Qxc5 Bb3 Nc6
+d4 Nf6 c4! g6 Nc3! d5! Bf4 Bg7 e3 c5 dxc5 Qa5 Rc1 dxc4 Bxc4 O-O Nf3 Qxc5 Bb3 Nc6 O-O Qa5
+d4 Nf6 c4! g6 Nc3! d5! Bg5 Ne4 Bh4 Nxc3 bxc3 dxc4 e3 Be6 Qb1 b6
+d4 Nf6 c4! g6 Nc3! d5! g3 Bg7 Bg2 dxc4 Qa4+ c6 Qxc4 O-O Nf3 Be6 Qd3 Nbd7
+d4 Nf6 c4! g6 Nc3! d5! Qa4+ Bd7 Qb3 dxc4 Qxc4 Bg7 e4 O-O Nf3 Bg4
+d4 Nf6 c4! g6 Nc3! d5! cxd5 Nxd5 Na4 Bg7 e4 Nb6 Nxb6 axb6 Nf3 O-O
+# Benoni, Benko, Czech, Old Indian
+d4 Nf6 c4! c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 Nf3 Bg7 Be2 O-O O-O Re8 Nd2 Na6 f3 Nc7 a4 b6
+d4 Nf6 c4! c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Bb5+ Nfd7 a4 O-O Nf3 Na6 O-O Nc7
+d4 Nf6 c4! c5 d5 e6 Nc3 exd5 cxd5 d6 Nf3 g6 g3 Bg7 Bg2 O-O O-O Re8 Nd2 a6 a4 Nbd7
+d4 Nf6 c4! c5 d5 e6 Nc3 exd5 cxd5 d6 Nf3 g6 Bf4 a6 a4 Bg7 e4 O-O Nd2 Nh5 Be3 Nd7
+d4 Nf6 c4! c5 d5 b5 cxb5 a6 bxa6 g6 Nc3 Bxa6 e4 Bxf1 Kxf1 d6 Nf3 Bg7 g3 O-O Kg2 Nbd7 h3 Qa5
+d4 Nf6 c4! c5 d5 b5 Nf3 g6 cxb5 a6 b6 Qxb6 Nc3 d6 e4 Bg7
+d4 Nf6 c4! c5 d5 b5 Nd2 bxc4 e4 c3 bxc3 g6 Ngf3 d6
+d4 Nf6 c4! c5 d5 b5 a4 b4 Nd2 e6 Ngf3 exd5 cxd5 d6
+d4 Nf6 c4! c5 d5 d6 Nc3 g6 e4 Bg7 Nf3 O-O Be2 e5 O-O Na6
+d4 Nf6 c4! c5 d5 e5 Nc3 d6 e4 Be7 Nf3 O-O Be2 Nbd7 O-O a6 a3 Ne8
+d4 Nf6 c4! c5 e3 g6 Nc3 Bg7 Nf3 O-O Be2 cxd4 exd4 d5 O-O Nc6
+d4 Nf6 c4! c5 dxc5 e6 Nc3 Bxc5 Nf3 Nc6 e3 O-O Be2 b6
+d4 Nf6 c4! d6 Nc3 e5 Nf3 Nbd7 e4 Be7 Be2 O-O O-O c6 Re1 a6 Bf1 Re8
+d4 Nf6 c4! d6 Nc3 Bf5 Nf3 c6 g3 Nbd7 Bg2 e5 O-O
+# Budapest, Fajarowicz, Black Knights' Tango, Blumenfeld
+d4 Nf6 c4! e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7 e3 Ngxe5 Nxe5 Nxe5 Be2 O-O O-O Bxd2 Qxd2 d6
+d4 Nf6 c4! e5 dxe5 Ng4 Nf3 Bc5 e3 Nc6 Be2 Ngxe5 Nxe5 Nxe5 O-O O-O Nc3 d6
+d4 Nf6 c4! e5 dxe5 Ne4 Nf3 Nc6 a3 d6 exd6 Bxd6 Qc2 Bf5 Nc3 Nxc3 Qxf5
+d4 Nf6 c4! Nc6 Nf3 e6 a3 d6 Nc3 g6 e4 Bg7
+d4 Nf6 c4! e6 Nf3! c5 d5 b5 Bg5 exd5 cxd5 h6 Bxf6 Qxf6 Qc2 d6
+d4 Nf6 c4! b6 Nc3 Bb7 Qc2 e6 a3 c5 e4
+d4 Nf6 c4! a6 Nc3 e6 e4 d5 e5 Nfd7

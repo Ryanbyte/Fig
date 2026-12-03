@@ -1,0 +1,15 @@
+match: A=.  B=versions/v2.1  100000 nodes/move  openings=148  max games=296  SPRT elo0=0 elo1=5 alpha=0.05 beta=0.05  concurrency=2  (Lua 5.4)
+  A overrides: use_egtb=false
+worker 0 log:
+fig: building the C search core (one time)...
+worker 1 log:
+fig: building the C search core (one time)...
+------------------------------------------------------------------------------
+RESULT A=. B=versions/v2.1 100000 nodes/move: +84 =126 -86  (296 games)  score 49.7%  Elo -2.3 [-31.9, +27.2]  LOS 43.9%  LLR -0.11 [-2.94, 2.94]
+pair scores (A): 0:10 0.5:42 1:47 1.5:38 2:11
+terminations: adjudicated draw=45, adjudicated win=169, checkmate=1, fifty-move rule=10, insufficient material=11, threefold repetition=60
+SPRT: no decision (game limit reached)
+
+real	14m36.116s
+user	0m3.871s
+sys	0m0.361s

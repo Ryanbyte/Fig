@@ -1,0 +1,192 @@
+# Fig match opening suite.
+#
+# One opening per line, SAN moves from the start position (no move numbers).
+# Text after '|' is a label. Lines starting with '#' are comments.
+# Written by hand for engine testing (main lines and common sidelines; each
+# line stops in a playable position). tools/match.lua --check-openings
+# replays every line with the engine's own move generator and searches the
+# final position, so illegal or clearly unbalanced lines can be spotted.
+# Every opening is played twice, once with each engine as White.
+# Lines marked '#x' were excluded because v1.2 searched to depth 9 scores
+# them beyond +-100 cp (mostly gambits and hypermodern lines that its
+# evaluation misjudges); paired games from them would carry little signal.
+
+# --- 1.e4 e5 ----------------------------------------------------------------
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 | Ruy Lopez closed
+e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 Nd6 | Ruy Lopez Berlin
+e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 O-O f6 | Ruy Lopez exchange
+e4 e5 Nf3 Nc6 Bb5 Bc5 c3 Nf6 O-O O-O | Ruy Lopez Cordel
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O b5 Bb3 Bb7 | Ruy Lopez Arkhangelsk
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 c3 Bd7 | Ruy Lopez Steinitz deferred
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d3 b5 Bb3 Be7 | Ruy Lopez d3
+e4 e5 Nf3 Nc6 Bb5 Nd4 Nxd4 exd4 O-O c6 | Ruy Lopez Bird
+e4 e5 Nf3 Nc6 Bb5 f5 Nc3 fxe4 Nxe4 d5 | Ruy Lopez Schliemann
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 b5 Bb3 d5 | Ruy Lopez open
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5 | Ruy Lopez Marshall
+e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Bxc6 dxc6 d3 Nd7 | Ruy Lopez delayed exchange
+e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6 | Italian Giuoco Pianissimo
+e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Be7 O-O O-O | Italian Two Knights d3
+e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Na5 | Two Knights Ng5
+#x e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 | Evans Gambit   (excluded: engine -103 cp at depth 9)
+e4 e5 Nf3 Nc6 Bc4 Be7 d4 d6 d5 Nb8 | Hungarian
+e4 e5 Nf3 Nc6 Bc4 Nf6 d4 exd4 O-O Bc5 e5 d5 | Max Lange
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 | Scotch Mieses
+e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 | Scotch Classical
+e4 e5 Nf3 Nc6 d4 exd4 c3 d5 exd5 Qxd5 | Goring declined
+e4 e5 Nf3 Nc6 d4 exd4 Bc4 Bc5 O-O d6 | Scotch Gambit
+e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Bb4 O-O O-O | Four Knights Spanish
+e4 e5 Nf3 Nc6 Nc3 Nf6 d4 exd4 Nxd4 Bb4 | Four Knights Scotch
+e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 | Petroff classical
+e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7 | Petroff Steinitz
+e4 e5 Nf3 d6 d4 Nf6 Nc3 Nbd7 Bc4 Be7 | Philidor
+e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Nf3 Be7 | Vienna Gambit
+e4 e5 Nc3 Nc6 Bc4 Bc5 d3 d6 Na4 Bb6 | Vienna Bc4
+e4 e5 f4 exf4 Nf3 g5 h4 g4 Ne5 Nf6 | King's Gambit Kieseritzky
+e4 e5 f4 d5 exd5 exf4 Nf3 Nf6 Bc4 Nxd5 | Falkbeer
+e4 e5 Bc4 Nf6 d3 c6 Nf3 d5 Bb3 Bd6 | Bishop's Opening
+e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Nf6 Nc3 Bb4 | Centre Game
+
+# --- Sicilian ---------------------------------------------------------------
+e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 e5 | Najdorf English attack
+e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 e6 | Najdorf Bg5
+e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 | Dragon
+e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bg5 e6 | Richter-Rauzer
+e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 | Sveshnikov
+e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 Nc3 Qc7 Be2 a6 | Taimanov
+e4 c5 Nf3 e6 d4 cxd4 Nxd4 a6 Bd3 Nf6 O-O Qc7 | Kan
+e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 d6 g4 h6 | Scheveningen Keres
+e4 c5 Nf3 Nc6 Bb5 g6 O-O Bg7 Re1 e5 | Rossolimo
+e4 c5 Nf3 d6 Bb5+ Bd7 Bxd7+ Qxd7 O-O Nc6 | Moscow
+e4 c5 c3 Nf6 e5 Nd5 d4 cxd4 Nf3 Nc6 | Alapin Nf6
+e4 c5 c3 d5 exd5 Qxd5 d4 Nf6 Nf3 e6 | Alapin d5
+e4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 | Closed Sicilian
+e4 c5 Nc3 Nc6 f4 g6 Nf3 Bg7 Bb5 Nd4 | Grand Prix
+e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 | Smith-Morra accepted
+e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6 c4 Bg7 | Accelerated Dragon Maroczy
+#x e4 c5 Nf3 g6 d4 cxd4 Nxd4 Nc6 Nc3 Bg7 Be3 Nf6 | Accelerated Dragon   (excluded: engine +121 cp at depth 9)
+e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Qb6 Nb3 Nf6 | Sicilian Qb6
+e4 c5 Nf3 e6 Nc3 Nc6 d4 cxd4 Nxd4 Nf6 Nxc6 bxc6 | Four Knights Sicilian
+e4 c5 Nf3 Nf6 e5 Nd5 Nc3 e6 Nxd5 exd5 | Nimzowitsch Sicilian
+e4 c5 Nf3 a6 c3 d5 exd5 Qxd5 d4 Nf6 | O'Kelly
+e4 c5 Nf3 d6 c3 Nf6 Be2 Nc6 d3 g6 | Sicilian slow c3
+e4 c5 Bc4 e6 Nc3 a6 a4 Nc6 Nge2 Nf6 | Sicilian Bc4
+
+# --- French -----------------------------------------------------------------
+e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 | Winawer
+e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 Bxe7 Qxe7 | French Classical
+e4 e6 d4 d5 Nc3 Nf6 e5 Nfd7 f4 c5 Nf3 Nc6 | French Steinitz
+e4 e6 d4 d5 Nd2 Nf6 e5 Nfd7 Bd3 c5 c3 Nc6 | Tarrasch closed
+e4 e6 d4 d5 Nd2 c5 exd5 Qxd5 Ngf3 cxd4 Bc4 Qd6 | Tarrasch open
+e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 a3 c4 | French Advance
+e4 e6 d4 d5 exd5 exd5 Nf3 Nf6 Bd3 Bd6 | French Exchange
+e4 e6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 | French Rubinstein
+e4 e6 d3 d5 Nd2 Nf6 Ngf3 c5 g3 Nc6 | KIA vs French
+e4 e6 d4 d5 Nc3 Bb4 Ne2 dxe4 a3 Be7 Nxe4 Nf6 | Winawer Ne2
+
+# --- Caro-Kann --------------------------------------------------------------
+#x e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 h4 h6 | Caro-Kann classical   (excluded: engine +106 cp at depth 9)
+e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Ng5 Ngf6 Bd3 e6 | Caro-Kann Karpov
+e4 c6 d4 d5 e5 Bf5 Nf3 e6 Be2 c5 | Caro-Kann advance
+e4 c6 d4 d5 exd5 cxd5 c4 Nf6 Nc3 e6 Nf3 Be7 | Panov
+e4 c6 d4 d5 exd5 cxd5 Bd3 Nc6 c3 Nf6 Bf4 Bg4 | Caro-Kann exchange
+e4 c6 Nc3 d5 Nf3 Bg4 h3 Bxf3 Qxf3 e6 | Caro-Kann two knights
+e4 c6 d4 d5 Nd2 dxe4 Nxe4 Nf6 Nxf6+ exf6 | Caro-Kann Tartakower
+#x e4 c6 d4 d5 Nc3 g6 Nf3 Bg7 h3 Nf6 | Caro-Kann g6   (excluded: engine +143 cp at depth 9)
+
+# --- other 1.e4 -------------------------------------------------------------
+e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 O-O | Pirc Austrian
+#x e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2 b5 | Pirc 150 attack   (excluded: engine +144 cp at depth 9)
+#x e4 g6 d4 Bg7 Nc3 d6 Be3 a6 Qd2 b5 | Modern   (excluded: engine +140 cp at depth 9)
+e4 g6 d4 Bg7 c4 d6 Nc3 e5 Nge2 Nc6 | Modern c4
+e4 d6 d4 Nf6 Nc3 e5 Nf3 Nbd7 Bc4 Be7 | Philidor via Pirc
+#x e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 | Scandinavian Qa5   (excluded: engine +136 cp at depth 9)
+e4 d5 exd5 Qxd5 Nc3 Qd6 d4 Nf6 Nf3 a6 | Scandinavian Qd6
+#x e4 d5 exd5 Nf6 d4 Nxd5 Nf3 g6 c4 Nb6 | Scandinavian Nf6   (excluded: engine +117 cp at depth 9)
+e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 | Alekhine modern
+e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 exd6 exd6 | Alekhine exchange
+e4 Nf6 e5 Nd5 Nc3 Nxc3 dxc3 d6 Nf3 Nc6 | Alekhine Nc3
+e4 Nc6 d4 d5 Nc3 dxe4 d5 Ne5 Bf4 Ng6 | Nimzowitsch defence
+e4 b6 d4 Bb7 Bd3 e6 Nf3 c5 c3 Nf6 | Owen
+
+# --- 1.d4 d5 ----------------------------------------------------------------
+d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 | QGD orthodox
+d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 | QGD exchange
+d4 d5 c4 e6 Nf3 Nf6 g3 Be7 Bg2 O-O O-O dxc4 | Catalan
+d4 d5 c4 e6 Nc3 Be7 Nf3 Nf6 Bf4 O-O e3 c5 | QGD Bf4
+d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 | Tarrasch defence
+d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 | QGA classical
+d4 d5 c4 dxc4 e4 e5 Nf3 exd4 Bxc4 Nc6 | QGA e4
+d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 | Slav main
+d4 d5 c4 c6 Nc3 Nf6 e3 a6 Nf3 b5 | Chebanenko Slav
+d4 d5 c4 c6 cxd5 cxd5 Nc3 Nf6 Bf4 Nc6 e3 Bf5 | Exchange Slav
+d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 e3 Nbd7 Bd3 dxc4 Bxc4 b5 | Meran
+d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 Bg5 h6 Bh4 dxc4 | Anti-Moscow
+d4 d5 c4 e6 Nc3 Nf6 Nf3 c6 e3 Nbd7 Qc2 Bd6 | Semi-Slav Qc2
+d4 d5 c4 c6 Nf3 Nf6 e3 Bf5 Nc3 e6 Nh4 Bg6 | Slow Slav
+d4 d5 c4 e6 Nf3 c6 Qc2 dxc4 Qxc4 Nf6 | Semi-Slav Qc2 early
+d4 d5 c4 Nc6 Nf3 Bg4 cxd5 Bxf3 gxf3 Qxd5 | Chigorin
+d4 d5 c4 e5 dxe5 d4 Nf3 Nc6 g3 Be6 | Albin
+d4 d5 Nf3 Nf6 Bf4 e6 e3 c5 c3 Nc6 Nbd2 Bd6 | London
+d4 d5 Nf3 Nf6 e3 e6 Bd3 c5 c3 Nc6 Nbd2 Bd6 | Colle
+d4 d5 Bf4 Nf6 e3 c5 c3 Nc6 Nd2 e6 | London Bf4 first
+
+# --- 1.d4 Nf6 ---------------------------------------------------------------
+d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5 | Nimzo Rubinstein
+d4 Nf6 c4 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3+ Qxc3 b6 | Nimzo classical
+d4 Nf6 c4 e6 Nc3 Bb4 f3 d5 a3 Bxc3+ bxc3 c5 | Nimzo Kmoch
+d4 Nf6 c4 e6 Nc3 Bb4 Bg5 h6 Bh4 c5 d5 d6 | Nimzo Leningrad
+d4 Nf6 c4 e6 Nc3 Bb4 Nf3 c5 g3 cxd4 Nxd4 O-O | Nimzo Romanishin
+d4 Nf6 c4 e6 Nf3 b6 g3 Ba6 b3 Bb4+ Bd2 Be7 | Queen's Indian
+d4 Nf6 c4 e6 Nf3 b6 a3 Bb7 Nc3 d5 cxd5 Nxd5 | QID Petrosian
+d4 Nf6 c4 e6 Nf3 Bb4+ Bd2 Qe7 g3 Nc6 | Bogo-Indian
+d4 Nf6 c4 e6 g3 d5 Bg2 dxc4 Nf3 c5 O-O Nc6 | Open Catalan
+d4 Nf6 c4 e6 Nf3 d5 Nc3 dxc4 e4 Bb4 Bg5 c5 | Vienna QGD
+d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 | KID classical
+d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3 O-O Be3 e5 | KID Saemisch
+d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4 O-O Nf3 c5 | KID four pawns
+d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nbd7 | KID fianchetto
+d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Be2 O-O Bg5 c5 | KID Averbakh
+d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 | Grunfeld exchange
+d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Qb3 dxc4 Qxc4 O-O | Grunfeld Russian
+d4 Nf6 c4 g6 Nc3 d5 Bf4 Bg7 e3 O-O Rc1 c5 | Grunfeld Bf4
+#x d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 | Modern Benoni   (excluded: engine +151 cp at depth 9)
+#x d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 Bxa6 Nc3 d6 | Benko accepted   (excluded: engine +181 cp at depth 9)
+d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ | Budapest
+d4 Nf6 c4 d6 Nc3 e5 Nf3 Nbd7 e4 Be7 | Old Indian
+d4 Nf6 Nf3 e6 Bf4 b6 e3 Bb7 h3 Be7 | London vs QID
+d4 Nf6 Nf3 g6 Bf4 Bg7 e3 O-O Be2 d6 h3 c5 | London vs KID
+d4 Nf6 Bg5 e6 e4 h6 Bxf6 Qxf6 Nc3 d6 | Trompowsky e6
+d4 Nf6 Bg5 Ne4 Bf4 c5 f3 Qa5+ c3 Nf6 | Trompowsky Ne4
+
+# --- other 1.d4 -------------------------------------------------------------
+d4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 | Leningrad Dutch
+d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d5 | Stonewall Dutch
+d4 e6 c4 b6 a3 Bb7 Nc3 f5 d5 Nf6 | English defence
+#x d4 c5 d5 e5 e4 d6 Nc3 Be7 Nf3 Bg4 | Old Benoni   (excluded: engine +107 cp at depth 9)
+
+# --- 1.c4 -------------------------------------------------------------------
+c4 e5 Nc3 Nf6 Nf3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nb6 | English four knights
+c4 e5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 Rb1 a5 | Closed English
+c4 e5 g3 Nf6 Bg2 d5 cxd5 Nxd5 Nc3 Nb6 | Reversed Dragon
+c4 e5 Nc3 Bb4 Nd5 Be7 d4 d6 e4 Nf6 | English Bb4
+c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 Nf3 e6 O-O Nge7 | Symmetrical English
+#x c4 c5 Nf3 Nf6 Nc3 d5 cxd5 Nxd5 e4 Nb4 | Symmetrical d5   (excluded: engine +116 cp at depth 9)
+c4 Nf6 Nc3 e6 e4 d5 e5 d4 exf6 dxc3 bxc3 Qxf6 | Flohr-Mikenas
+c4 Nf6 Nc3 g6 e4 d6 d4 Bg7 Nf3 O-O | English to KID
+c4 e6 Nc3 d5 d4 Be7 Nf3 Nf6 Bg5 h6 | English to QGD
+c4 g6 Nc3 Bg7 g3 c5 Bg2 Nc6 e3 e6 | English g6
+c4 c6 Nf3 d5 e3 Nf6 Nc3 e6 b3 Nbd7 | English vs Slav setup
+c4 f5 Nc3 Nf6 g3 g6 Bg2 Bg7 Nf3 O-O | English vs Dutch
+
+# --- 1.Nf3 and others -------------------------------------------------------
+Nf3 d5 g3 Nf6 Bg2 c6 O-O Bg4 d3 Nbd7 | KIA
+Nf3 d5 c4 e6 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 | Reti
+Nf3 d5 c4 d4 e3 Nc6 exd4 Nxd4 Nxd4 Qxd4 | Reti d4
+Nf3 Nf6 g3 g6 Bg2 Bg7 O-O O-O d3 d6 c4 e5 | Double fianchetto
+Nf3 c5 c4 Nc6 Nc3 e5 e3 Nf6 d4 e4 | Nf3 c5 English
+Nf3 f5 d3 Nf6 e4 fxe4 dxe4 e5 Bc4 Bc5 | Lisitsin-style
+Nf3 d6 d4 Bg4 c4 Nd7 e4 e5 Be2 Ngf6 | Nf3 d6
+Nf3 Nf6 c4 b6 g3 Bb7 Bg2 e6 O-O Be7 Nc3 O-O | Nf3 hedgehog
+g3 d5 Bg2 e5 d3 Nf6 Nf3 Nc6 O-O Be7 | Benko opening
+b3 e5 Bb2 Nc6 e3 d5 Bb5 Bd6 Nf3 Qe7 | Larsen
+f4 d5 Nf3 g6 e3 Bg7 Be2 Nf6 O-O O-O | Bird
